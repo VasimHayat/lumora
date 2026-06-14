@@ -1,0 +1,84 @@
+<div
+  class="rounded-2xl border border-[var(--p-content-border-color)] bg-[var(--p-content-background)] p-5 shadow-sm"
+>
+  <div class="mb-4 flex items-center gap-2">
+    <i class="pi pi-question-circle text-[var(--p-primary-color)]"></i>
+    <h3 class="text-lg font-bold">Quick Quiz · {{ quiz().title }}</h3>
+  </div>
+
+  @for (q of quiz().questions; track q.id; let qi = $index) {
+    <div class="mb-5">
+      <p class="mb-2 font-medium">{{ qi + 1 }}. {{ q.question }}</p>
+      <div class="grid gap-2">
+        @for (opt of q.options; track $index) {
+          <button
+            type="button"
+            (click)="choose(q.id, $index)"
+            class="flex items-center gap-3 rounded-xl border px-3 py-2.5 text-left text-sm transition-colors"
+            [class.cursor-default]="submitted()"
+            [class]="
+              submitted()
+                ? ($index === q.correctIndex
+                    ? 'border-bull bg-bull-soft'
+                    : (isChosen(q.id, $index) ? 'border-bear bg-bear-soft' : 'border-[var(--p-content-border-color)]'))
+                : (isChosen(q.id, $index)
+                    ? 'border-[var(--p-primary-color)] bg-[var(--p-highlight-background)]'
+                    : 'border-[var(--p-content-border-color)] hover:bg-[var(--p-content-hover-background)]')
+            "
+          >
+            <span
+              class="grid h-6 w-6 shrink-0 place-items-center rounded-full border text-xs font-semibold"
+              [class.border-[var(--p-primary-color)]]="isChosen(q.id, $index) && !submitted()"
+            >
+              {{ ['A', 'B', 'C', 'D'][$index] }}
+            </span>
+            <span class="flex-1">{{ opt }}</span>
+            @if (submitted() && $index === q.correctIndex) {
+              <i class="pi pi-check text-bull"></i>
+            } @else if (submitted() && isChosen(q.id, $index)) {
+              <i class="pi pi-times text-bear"></i>
+            }
+          </button>
+        }
+      </div>
+      @if (submitted()) {
+        <p class="mt-2 rounded-lg bg-[var(--p-content-hover-background)] p-2.5 text-xs text-[var(--p-text-muted-color)]">
+          <i class="pi pi-info-circle mr-1"></i>{{ q.explanation }}
+        </p>
+      }
+    </div>
+  }
+
+  @if (!submitted()) {
+    <button
+      type="button"
+      (click)="submit()"
+      [disabled]="!allAnswered()"
+      class="rounded-xl bg-[var(--p-primary-color)] px-5 py-2.5 text-sm font-semibold text-[var(--p-primary-contrast-color)] transition-opacity disabled:opacity-40"
+    >
+      Submit answers
+    </button>
+    @if (!allAnswered()) {
+      <span class="ml-3 text-xs text-[var(--p-text-muted-color)]">Answer all questions to submit</span>
+    }
+  } @else {
+    <div class="flex flex-wrap items-center gap-4">
+      <div
+        class="rounded-xl px-4 py-2 text-sm font-bold"
+        [class]="pct() >= 70 ? 'bg-bull-soft text-bull' : 'bg-bear-soft text-bear'"
+      >
+        Score: {{ score() }} / {{ total() }} ({{ pct() }}%)
+      </div>
+      <span class="text-sm">
+        {{ pct() >= 70 ? '🎉 Great work — concept locked in!' : 'Review the lesson and try again.' }}
+      </span>
+      <button
+        type="button"
+        (click)="retry()"
+        class="ml-auto rounded-xl border border-[var(--p-content-border-color)] px-4 py-2 text-sm font-semibold hover:bg-[var(--p-content-hover-background)]"
+      >
+        <i class="pi pi-refresh mr-1"></i>Retry
+      </button>
+    </div>
+  }
+</div>

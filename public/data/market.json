@@ -1,0 +1,130 @@
+{
+  "indices": [
+    {
+      "symbol": "GMI",
+      "name": "Global Market Index",
+      "value": 4812.65,
+      "change": 38.12,
+      "changePct": 0.8,
+      "history": [4710, 4725, 4702, 4740, 4768, 4755, 4789, 4774, 4798, 4812]
+    },
+    {
+      "symbol": "TCX",
+      "name": "Tech 100",
+      "value": 16240.3,
+      "change": -92.4,
+      "changePct": -0.57,
+      "history": [16310, 16280, 16350, 16290, 16410, 16380, 16330, 16360, 16280, 16240]
+    },
+    {
+      "symbol": "BLU",
+      "name": "Blue Chip 30",
+      "value": 38110.9,
+      "change": 145.6,
+      "changePct": 0.38,
+      "history": [37820, 37910, 37880, 37990, 38010, 37950, 38040, 38080, 38000, 38111]
+    },
+    {
+      "symbol": "VLX",
+      "name": "Volatility Index",
+      "value": 14.7,
+      "change": -0.6,
+      "changePct": -3.92,
+      "history": [16.2, 15.8, 16.4, 15.5, 15.1, 15.6, 14.9, 15.2, 14.8, 14.7]
+    }
+  ],
+  "stocks": [
+    {
+      "symbol": "LUMR",
+      "name": "Lumora Dynamics",
+      "sector": "Technology",
+      "price": 182.4,
+      "change": 3.6,
+      "changePct": 2.01,
+      "marketCap": 920000000000,
+      "pe": 28.4,
+      "eps": 6.42,
+      "dividendYield": 0.6,
+      "volume": 18400000,
+      "history": [172, 175, 174, 178, 176, 180, 179, 181, 179, 182.4]
+    },
+    {
+      "symbol": "NVTX",
+      "name": "Novatix Semiconductors",
+      "sector": "Technology",
+      "price": 624.1,
+      "change": -8.9,
+      "changePct": -1.41,
+      "marketCap": 1480000000000,
+      "pe": 41.2,
+      "eps": 15.15,
+      "dividendYield": 0.1,
+      "volume": 24100000,
+      "history": [640, 635, 648, 632, 645, 630, 638, 629, 633, 624.1]
+    },
+    {
+      "symbol": "HELX",
+      "name": "Helix BioCare",
+      "sector": "Healthcare",
+      "price": 96.2,
+      "change": 1.1,
+      "changePct": 1.16,
+      "marketCap": 210000000000,
+      "pe": 22.7,
+      "eps": 4.24,
+      "dividendYield": 1.8,
+      "volume": 7600000,
+      "history": [92, 93, 91, 94, 93, 95, 94, 95, 95, 96.2]
+    },
+    {
+      "symbol": "ORBT",
+      "name": "Orbit Energy",
+      "sector": "Energy",
+      "price": 54.7,
+      "change": -0.9,
+      "changePct": -1.62,
+      "marketCap": 130000000000,
+      "pe": 11.3,
+      "eps": 4.84,
+      "dividendYield": 4.2,
+      "volume": 9900000,
+      "history": [57, 56, 56.5, 55, 55.8, 54.9, 55.4, 54.6, 55.1, 54.7]
+    },
+    {
+      "symbol": "VERA",
+      "name": "Vera Financial Group",
+      "sector": "Financials",
+      "price": 138.9,
+      "change": 0.7,
+      "changePct": 0.51,
+      "marketCap": 305000000000,
+      "pe": 13.6,
+      "eps": 10.21,
+      "dividendYield": 2.9,
+      "volume": 5400000,
+      "history": [136, 137, 136.5, 138, 137.4, 138.2, 137.9, 138.5, 138.1, 138.9]
+    },
+    {
+      "symbol": "ZENT",
+      "name": "Zenith Retail",
+      "sector": "Consumer",
+      "price": 73.5,
+      "change": 1.9,
+      "changePct": 2.65,
+      "marketCap": 88000000000,
+      "pe": 19.8,
+      "eps": 3.71,
+      "dividendYield": 1.2,
+      "volume": 6200000,
+      "history": [69, 70, 71, 70.5, 72, 71.4, 72.6, 72.1, 72.9, 73.5]
+    }
+  ],
+  "sectors": [
+    { "sector": "Technology", "changePct": 1.4 },
+    { "sector": "Healthcare", "changePct": 0.9 },
+    { "sector": "Financials", "changePct": 0.5 },
+    { "sector": "Consumer", "changePct": 2.1 },
+    { "sector": "Energy", "changePct": -1.6 },
+    { "sector": "Industrials", "changePct": -0.3 }
+  ]
+}

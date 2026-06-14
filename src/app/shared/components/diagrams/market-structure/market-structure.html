@@ -1,0 +1,56 @@
+<div
+  class="rounded-2xl border border-[var(--p-content-border-color)] bg-[var(--p-content-background)] p-4 shadow-sm"
+>
+  <svg viewBox="0 0 760 220" class="w-full" preserveAspectRatio="xMidYMid meet">
+    <defs>
+      <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+        <path d="M0,0 L8,3 L0,6 Z" fill="var(--p-text-muted-color)" />
+      </marker>
+    </defs>
+
+    <!-- nodes -->
+    <g font-size="13" font-weight="600" text-anchor="middle">
+      <!-- You -->
+      <rect x="20" y="80" width="130" height="60" rx="12" fill="rgba(99,102,241,0.12)" stroke="#6366f1" />
+      <text x="85" y="106" fill="#6366f1">Investor /</text>
+      <text x="85" y="124" fill="#6366f1">Trader</text>
+
+      <!-- Broker -->
+      <rect x="220" y="80" width="130" height="60" rx="12" fill="rgba(16,185,129,0.12)" stroke="#10b981" />
+      <text x="285" y="106" fill="#10b981">Broker</text>
+      <text x="285" y="124" fill="#10b981" font-size="10" font-weight="400">(app / platform)</text>
+
+      <!-- Exchange -->
+      <rect x="420" y="80" width="130" height="60" rx="12" fill="rgba(245,158,11,0.12)" stroke="#f59e0b" />
+      <text x="485" y="106" fill="#f59e0b">Exchange</text>
+      <text x="485" y="124" fill="#f59e0b" font-size="10" font-weight="400">(NYSE / NSE)</text>
+
+      <!-- Counterparty -->
+      <rect x="620" y="80" width="130" height="60" rx="12" fill="rgba(236,72,153,0.12)" stroke="#ec4899" />
+      <text x="685" y="106" fill="#ec4899">Market Maker</text>
+      <text x="685" y="124" fill="#ec4899" font-size="10" font-weight="400">/ other trader</text>
+    </g>
+
+    <!-- arrows -->
+    <g stroke="var(--p-text-muted-color)" stroke-width="2" marker-end="url(#arrow)">
+      <line x1="152" y1="110" x2="216" y2="110" />
+      <line x1="352" y1="110" x2="416" y2="110" />
+      <line x1="552" y1="110" x2="616" y2="110" />
+    </g>
+
+    <!-- arrow labels -->
+    <g font-size="11" fill="var(--p-text-muted-color)" text-anchor="middle">
+      <text x="184" y="100">places order</text>
+      <text x="384" y="100">routes</text>
+      <text x="584" y="100">matches</text>
+    </g>
+
+    <!-- primary vs secondary brackets -->
+    <text x="85" y="40" text-anchor="middle" font-size="11" fill="var(--p-text-muted-color)">
+      Primary market = IPO (company → you)
+    </text>
+    <text x="585" y="180" text-anchor="middle" font-size="11" fill="var(--p-text-muted-color)">
+      Secondary market = trading existing shares
+    </text>
+  </svg>
+</div>

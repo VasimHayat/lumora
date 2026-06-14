@@ -1,0 +1,87 @@
+<!-- Header -->
+<div class="mb-6">
+  <p class="eyebrow mb-2">Curriculum</p>
+  <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Learning Path</h1>
+  <p class="mt-1 text-[var(--p-text-muted-color)]">
+    From your first share to advanced strategy — each lesson pairs plain language with a diagram, a
+    chart and a quick quiz.
+  </p>
+</div>
+
+<!-- Overall progress -->
+<div
+  class="mb-8 rounded-2xl border border-[var(--p-content-border-color)] bg-gradient-to-br from-[var(--p-content-background)] to-[var(--p-content-hover-background)] p-5"
+>
+  <div class="flex items-center justify-between">
+    <span class="text-sm font-semibold">Your progress</span>
+    <span class="text-sm font-bold text-[var(--p-primary-color)]">{{ overallPct() }}%</span>
+  </div>
+  <div class="mt-2 h-2.5 w-full overflow-hidden rounded-full bg-[var(--p-content-border-color)]">
+    <div
+      class="bg-brand-gradient h-full rounded-full transition-all duration-500"
+      [style.width.%]="overallPct()"
+    ></div>
+  </div>
+  <p class="mt-2 text-xs text-[var(--p-text-muted-color)]">
+    {{ progress.completedCount() }} of {{ totalLessons() }} lessons completed
+  </p>
+</div>
+
+<!-- Modules -->
+<div class="space-y-6">
+  @for (m of modules(); track m.id) {
+    <section
+      class="overflow-hidden rounded-2xl border border-[var(--p-content-border-color)] bg-[var(--p-content-background)] shadow-sm"
+    >
+      <div class="flex items-start gap-4 border-b border-[var(--p-content-border-color)] p-5">
+        <span
+          class="grid h-12 w-12 shrink-0 place-items-center rounded-xl text-white"
+          [style.background]="m.accent"
+        >
+          <i [class]="m.icon" class="text-xl"></i>
+        </span>
+        <div class="min-w-0 flex-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <h2 class="text-lg font-bold">{{ m.title }}</h2>
+            <lum-level-badge [level]="m.level" />
+          </div>
+          <p class="mt-1 text-sm text-[var(--p-text-muted-color)]">{{ m.description }}</p>
+        </div>
+        <span class="shrink-0 text-xs font-semibold text-[var(--p-text-muted-color)]">
+          {{ moduleCompleted(m.lessons) }}/{{ m.lessons.length }}
+        </span>
+      </div>
+
+      <ul class="divide-y divide-[var(--p-content-border-color)]">
+        @for (lesson of m.lessons; track lesson.id; let i = $index) {
+          <li>
+            <a
+              [routerLink]="['/learn', 'lesson', lesson.id]"
+              class="flex items-center gap-4 px-5 py-3.5 transition-colors hover:bg-[var(--p-content-hover-background)]"
+            >
+              <span
+                class="grid h-8 w-8 shrink-0 place-items-center rounded-full text-sm font-semibold"
+                [class]="
+                  isDone(lesson.id)
+                    ? 'bg-bull-soft text-bull'
+                    : 'bg-[var(--p-content-hover-background)] text-[var(--p-text-muted-color)]'
+                "
+              >
+                @if (isDone(lesson.id)) {
+                  <i class="pi pi-check"></i>
+                } @else {
+                  {{ i + 1 }}
+                }
+              </span>
+              <span class="flex-1 text-sm font-medium">{{ lesson.title }}</span>
+              <span class="text-xs text-[var(--p-text-muted-color)]">
+                <i class="pi pi-clock mr-1"></i>{{ lesson.durationMin }} min
+              </span>
+              <i class="pi pi-chevron-right text-xs text-[var(--p-text-muted-color)]"></i>
+            </a>
+          </li>
+        }
+      </ul>
+    </section>
+  }
+</div>

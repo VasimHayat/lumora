@@ -1,0 +1,88 @@
+@if (lesson(); as l) {
+  <article class="mx-auto max-w-3xl">
+    <!-- Breadcrumb -->
+    <a
+      routerLink="/learn"
+      class="mb-4 inline-flex items-center gap-1.5 text-sm text-[var(--p-text-muted-color)] hover:text-[var(--p-primary-color)]"
+    >
+      <i class="pi pi-arrow-left text-xs"></i> Back to Learning Path
+    </a>
+
+    <!-- Header -->
+    <header class="mb-6">
+      <div class="mb-2 flex flex-wrap items-center gap-2">
+        <lum-level-badge [level]="l.level" />
+        <span class="text-xs text-[var(--p-text-muted-color)]">
+          <i class="pi pi-clock mr-1"></i>{{ l.durationMin }} min read
+        </span>
+      </div>
+      <h1 class="flex items-start gap-3 text-2xl font-bold tracking-tight sm:text-3xl">
+        <i [class]="l.icon" class="mt-1 text-[var(--p-primary-color)]"></i>
+        <span>{{ l.title }}</span>
+      </h1>
+      <p class="mt-2 text-[var(--p-text-muted-color)]">{{ l.summary }}</p>
+    </header>
+
+    <!-- Blocks -->
+    <div class="lesson-body">
+      @for (block of l.blocks; track $index) {
+        <lum-lesson-block [block]="block" />
+      }
+    </div>
+
+    <!-- Quiz -->
+    @if (quiz(); as q) {
+      <div class="my-8">
+        <lum-quiz-panel [quiz]="q" />
+      </div>
+    }
+
+    <!-- Complete toggle -->
+    <div class="my-8 flex justify-center">
+      <button
+        type="button"
+        (click)="toggleComplete()"
+        class="inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-semibold transition-colors"
+        [class]="
+          isDone()
+            ? 'bg-bull-soft text-bull'
+            : 'bg-[var(--p-primary-color)] text-[var(--p-primary-contrast-color)] hover:opacity-90'
+        "
+      >
+        <i [class]="isDone() ? 'pi pi-check-circle' : 'pi pi-circle'"></i>
+        {{ isDone() ? 'Completed — click to undo' : 'Mark lesson as complete' }}
+      </button>
+    </div>
+
+    <!-- Prev / Next -->
+    <nav class="mt-8 flex items-stretch justify-between gap-3 border-t border-[var(--p-content-border-color)] pt-5">
+      @if (prev(); as p) {
+        <a
+          [routerLink]="['/learn', 'lesson', p.id]"
+          class="group flex flex-1 flex-col rounded-xl border border-[var(--p-content-border-color)] p-3 text-left transition-colors hover:bg-[var(--p-content-hover-background)]"
+        >
+          <span class="text-xs text-[var(--p-text-muted-color)]"><i class="pi pi-arrow-left mr-1"></i>Previous</span>
+          <span class="mt-0.5 text-sm font-semibold">{{ p.title }}</span>
+        </a>
+      } @else {
+        <span class="flex-1"></span>
+      }
+      @if (next(); as n) {
+        <a
+          [routerLink]="['/learn', 'lesson', n.id]"
+          class="group flex flex-1 flex-col items-end rounded-xl border border-[var(--p-content-border-color)] p-3 text-right transition-colors hover:bg-[var(--p-content-hover-background)]"
+        >
+          <span class="text-xs text-[var(--p-text-muted-color)]">Next<i class="pi pi-arrow-right ml-1"></i></span>
+          <span class="mt-0.5 text-sm font-semibold">{{ n.title }}</span>
+        </a>
+      } @else {
+        <span class="flex-1"></span>
+      }
+    </nav>
+  </article>
+} @else {
+  <div class="grid place-items-center py-24 text-center">
+    <i class="pi pi-spin pi-spinner text-3xl text-[var(--p-text-muted-color)]"></i>
+    <p class="mt-3 text-[var(--p-text-muted-color)]">Loading lesson…</p>
+  </div>
+}

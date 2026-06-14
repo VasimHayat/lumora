@@ -1,0 +1,34 @@
+<div class="mb-6">
+  <p class="eyebrow mb-2">Practice</p>
+  <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Charts Lab</h1>
+  <p class="mt-1 text-[var(--p-text-muted-color)]">
+    Switch between chart types over the same week of data and see how each tells a different story.
+  </p>
+</div>
+
+<!-- Type switcher -->
+<div class="mb-5 flex flex-wrap gap-2">
+  @for (o of options; track o.key) {
+    <button
+      type="button"
+      (click)="set(o.key)"
+      class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition-colors"
+      [class]="
+        type() === o.key
+          ? 'bg-[var(--p-primary-color)] text-[var(--p-primary-contrast-color)]'
+          : 'bg-[var(--p-content-hover-background)] hover:bg-[var(--p-content-border-color)]'
+      "
+    >
+      <i [class]="o.icon"></i> {{ o.label }}
+    </button>
+  }
+</div>
+
+<!-- Chart -->
+@if (type() === 'candlestick') {
+  <lum-candlestick-chart [candles]="candles" title="Sample week — candlestick" />
+} @else {
+  <lum-chart-card [spec]="spec()" [height]="320" />
+}
+
+<lum-callout kind="tip">{{ explanation() }}</lum-callout>

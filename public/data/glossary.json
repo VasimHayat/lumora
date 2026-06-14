@@ -1,0 +1,671 @@
+[
+  {
+    "term": "Stock (Share)",
+    "definition": "A unit of ownership in a company. Owning one share means you own a tiny slice of the business and its future profits.",
+    "category": "Basics",
+    "level": "beginner",
+    "related": ["Equity", "Dividend"]
+  },
+  {
+    "term": "Stock Exchange",
+    "definition": "A regulated marketplace (like NYSE or NSE) where buyers and sellers trade shares of listed companies.",
+    "category": "Basics",
+    "level": "beginner"
+  },
+  {
+    "term": "IPO",
+    "definition": "Initial Public Offering — the first time a private company sells its shares to the public to raise money.",
+    "category": "Basics",
+    "level": "beginner"
+  },
+  {
+    "term": "Bid",
+    "definition": "The highest price a buyer is currently willing to pay for a stock.",
+    "category": "Trading",
+    "level": "beginner",
+    "related": ["Ask", "Spread"]
+  },
+  {
+    "term": "Ask",
+    "definition": "The lowest price a seller is currently willing to accept for a stock.",
+    "category": "Trading",
+    "level": "beginner",
+    "related": ["Bid", "Spread"]
+  },
+  {
+    "term": "Spread",
+    "definition": "The gap between the bid and the ask price. A smaller spread usually means a more liquid, easier-to-trade stock.",
+    "category": "Trading",
+    "level": "beginner",
+    "related": ["Bid", "Ask", "Liquidity"]
+  },
+  {
+    "term": "Market Order",
+    "definition": "An order to buy or sell immediately at the best available price. Fast, but the exact price isn't guaranteed.",
+    "category": "Trading",
+    "level": "beginner",
+    "related": ["Limit Order"]
+  },
+  {
+    "term": "Limit Order",
+    "definition": "An order to buy or sell only at a specific price or better. You control the price, but it may not fill.",
+    "category": "Trading",
+    "level": "beginner",
+    "related": ["Market Order", "Stop-Loss"]
+  },
+  {
+    "term": "Stop-Loss",
+    "definition": "An order that automatically sells your position once the price falls to a set level, to limit losses.",
+    "category": "Risk",
+    "level": "beginner"
+  },
+  {
+    "term": "OHLC",
+    "definition": "Open, High, Low, Close — the four prices that summarize a stock's movement over a period and form a candlestick.",
+    "category": "Charts",
+    "level": "beginner",
+    "related": ["Candlestick"]
+  },
+  {
+    "term": "Candlestick",
+    "definition": "A chart symbol showing the open, high, low and close for a period. Green = price rose, red = price fell.",
+    "category": "Charts",
+    "level": "beginner",
+    "related": ["OHLC"]
+  },
+  {
+    "term": "Volume",
+    "definition": "The number of shares traded during a period. High volume signals strong interest and conviction behind a move.",
+    "category": "Charts",
+    "level": "beginner"
+  },
+  {
+    "term": "Market Capitalization",
+    "definition": "The total value of a company's shares = share price × number of shares. Classifies firms as large-, mid- or small-cap.",
+    "category": "Fundamentals",
+    "level": "beginner"
+  },
+  {
+    "term": "Dividend",
+    "definition": "A share of company profits paid out to shareholders, usually quarterly, as cash.",
+    "category": "Fundamentals",
+    "level": "beginner"
+  },
+  {
+    "term": "P/E Ratio",
+    "definition": "Price-to-Earnings ratio = share price ÷ earnings per share. Roughly, how much investors pay for $1 of profit.",
+    "category": "Fundamentals",
+    "level": "intermediate",
+    "related": ["EPS"]
+  },
+  {
+    "term": "EPS",
+    "definition": "Earnings Per Share = net profit ÷ number of shares. A core measure of company profitability.",
+    "category": "Fundamentals",
+    "level": "intermediate",
+    "related": ["P/E Ratio"]
+  },
+  {
+    "term": "Moving Average",
+    "definition": "The average closing price over a number of periods, smoothing out noise to reveal the trend (SMA / EMA).",
+    "category": "Technical",
+    "level": "intermediate"
+  },
+  {
+    "term": "Bull Market",
+    "definition": "A sustained period of rising prices and optimism.",
+    "category": "Basics",
+    "level": "beginner",
+    "related": ["Bear Market"]
+  },
+  {
+    "term": "Bear Market",
+    "definition": "A sustained period of falling prices (typically 20%+ down) and pessimism.",
+    "category": "Basics",
+    "level": "beginner",
+    "related": ["Bull Market"]
+  },
+  {
+    "term": "RSI",
+    "definition": "Relative Strength Index — a momentum indicator (0–100). Above 70 = possibly overbought, below 30 = possibly oversold.",
+    "category": "Technical",
+    "level": "advanced"
+  },
+  {
+    "term": "Diversification",
+    "definition": "Spreading money across many assets so that one bad investment doesn't sink your whole portfolio.",
+    "category": "Risk",
+    "level": "intermediate"
+  },
+  {
+    "term": "Call Option",
+    "definition": "A contract giving the right (not obligation) to buy a stock at a set strike price before expiry.",
+    "category": "Derivatives",
+    "level": "advanced",
+    "related": ["Put Option"]
+  },
+  {
+    "term": "Put Option",
+    "definition": "A contract giving the right (not obligation) to sell a stock at a set strike price before expiry.",
+    "category": "Derivatives",
+    "level": "advanced",
+    "related": ["Call Option"]
+  },
+  {
+    "term": "Liquidity",
+    "definition": "How easily an asset can be bought or sold without moving its price. Cash is the most liquid asset.",
+    "category": "Trading",
+    "level": "intermediate"
+  },
+  {
+    "term": "Money",
+    "definition": "A widely trusted tool that works as a medium of exchange, a unit of account, and a store of value.",
+    "category": "Economics",
+    "level": "beginner",
+    "related": ["Fiat Money", "Inflation"]
+  },
+  {
+    "term": "Fiat Money",
+    "definition": "Currency that isn't backed by a physical commodity like gold. Its value comes from government decree and collective trust.",
+    "category": "Economics",
+    "level": "beginner",
+    "related": ["Money", "Inflation"]
+  },
+  {
+    "term": "Inflation",
+    "definition": "The gradual rise in the general level of prices, which lowers the purchasing power of each unit of money over time.",
+    "category": "Economics",
+    "level": "beginner",
+    "related": ["Purchasing Power", "Real Return"]
+  },
+  {
+    "term": "Purchasing Power",
+    "definition": "How much real stuff a unit of money can buy. Inflation erodes it; investing aims to grow it.",
+    "category": "Economics",
+    "level": "beginner",
+    "related": ["Inflation"]
+  },
+  {
+    "term": "Nominal Return",
+    "definition": "The headline return on an investment before subtracting inflation.",
+    "category": "Economics",
+    "level": "intermediate",
+    "related": ["Real Return", "Inflation"]
+  },
+  {
+    "term": "Real Return",
+    "definition": "Your return after subtracting inflation — what your purchasing power actually grew. Real ≈ Nominal − Inflation.",
+    "category": "Economics",
+    "level": "intermediate",
+    "related": ["Nominal Return", "Inflation"]
+  },
+  {
+    "term": "Time Value of Money",
+    "definition": "The principle that a dollar today is worth more than a dollar tomorrow, because today's dollar can be invested and earn returns.",
+    "category": "Investing",
+    "level": "beginner",
+    "related": ["Present Value", "Future Value", "Compound Interest"]
+  },
+  {
+    "term": "Present Value",
+    "definition": "What a future sum of money is worth today, after discounting it back at a given rate. PV = FV ÷ (1 + r)ⁿ.",
+    "category": "Investing",
+    "level": "intermediate",
+    "related": ["Future Value", "Time Value of Money"]
+  },
+  {
+    "term": "Future Value",
+    "definition": "What an amount today will grow to in the future at a given rate. FV = PV × (1 + r)ⁿ.",
+    "category": "Investing",
+    "level": "intermediate",
+    "related": ["Present Value", "Compound Interest"]
+  },
+  {
+    "term": "Compound Interest",
+    "definition": "Earning returns on your past returns, not just your original amount. Small and slow at first, then explosive over time.",
+    "category": "Investing",
+    "level": "beginner",
+    "related": ["Time Value of Money", "Rule of 72"]
+  },
+  {
+    "term": "Rule of 72",
+    "definition": "A shortcut for how long money takes to double: divide 72 by the annual return %. At 8%, money doubles in ~9 years.",
+    "category": "Investing",
+    "level": "beginner",
+    "related": ["Compound Interest"]
+  },
+  {
+    "term": "Market Index",
+    "definition": "A basket of stocks tracked as a single number, used to gauge how a whole market or sector is doing.",
+    "category": "Basics",
+    "level": "beginner",
+    "related": ["Index Fund"]
+  },
+  {
+    "term": "Index Fund",
+    "definition": "A low-cost fund that automatically holds every stock in an index, letting you 'own the market' in one purchase.",
+    "category": "Investing",
+    "level": "beginner",
+    "related": ["Market Index", "Diversification"]
+  },
+  {
+    "term": "Income Statement",
+    "definition": "The 'P&L' — shows revenue, costs and profit over a period. Answers: did the company make money?",
+    "category": "Financials",
+    "level": "beginner",
+    "related": ["Balance Sheet", "Cash Flow Statement", "Net Income (Bottom Line)"]
+  },
+  {
+    "term": "Balance Sheet",
+    "definition": "A snapshot of what a company owns and owes at one moment. Always satisfies Assets = Liabilities + Equity.",
+    "category": "Financials",
+    "level": "beginner",
+    "related": ["Assets", "Liabilities", "Shareholders' Equity"]
+  },
+  {
+    "term": "Cash Flow Statement",
+    "definition": "Tracks the real cash moving in and out across operating, investing and financing activities.",
+    "category": "Financials",
+    "level": "beginner",
+    "related": ["Free Cash Flow (FCF)", "Operating Cash Flow", "Capital Expenditure (CapEx)"]
+  },
+  {
+    "term": "Revenue (Top Line)",
+    "definition": "All the money a company brings in from sales before any costs are subtracted. Sits at the top of the income statement.",
+    "category": "Financials",
+    "level": "beginner",
+    "related": ["Net Income (Bottom Line)", "Gross Profit"]
+  },
+  {
+    "term": "Cost of Goods Sold (COGS)",
+    "definition": "The direct cost of producing the goods or services that were sold (materials, direct labour).",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Gross Profit", "Revenue (Top Line)"]
+  },
+  {
+    "term": "Gross Profit",
+    "definition": "Revenue minus COGS — what's left after the direct cost of making the product, before operating expenses.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Gross Margin", "Cost of Goods Sold (COGS)"]
+  },
+  {
+    "term": "Gross Margin",
+    "definition": "Gross profit ÷ revenue, as a %. Shows how much of each sales dollar survives production costs.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Gross Profit", "Operating Margin", "Net Margin"]
+  },
+  {
+    "term": "Operating Expenses (OpEx)",
+    "definition": "The day-to-day costs of running the business beyond production — SG&A, R&D, marketing.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["SG&A", "R&D", "Operating Income (EBIT)"]
+  },
+  {
+    "term": "SG&A",
+    "definition": "Selling, General & Administrative expenses — salaries, rent, marketing and admin overheads.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Operating Expenses (OpEx)"]
+  },
+  {
+    "term": "R&D",
+    "definition": "Research & Development spending — investment in creating new products and technology.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Operating Expenses (OpEx)"]
+  },
+  {
+    "term": "Operating Income (EBIT)",
+    "definition": "Profit from core operations — Earnings Before Interest and Taxes. Strips out financing and tax effects.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["EBITDA", "Operating Margin"]
+  },
+  {
+    "term": "EBITDA",
+    "definition": "Earnings Before Interest, Taxes, Depreciation and Amortization — a rough proxy for operating cash generation.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Operating Income (EBIT)", "Depreciation", "Amortization"]
+  },
+  {
+    "term": "Depreciation",
+    "definition": "Spreading the cost of a physical asset (like machinery) over its useful life as a yearly expense.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Amortization", "EBITDA"]
+  },
+  {
+    "term": "Amortization",
+    "definition": "Like depreciation, but for intangible assets (patents, software) spread over time.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Depreciation", "EBITDA"]
+  },
+  {
+    "term": "Net Income (Bottom Line)",
+    "definition": "The final profit after every cost, interest and tax. What's actually left for shareholders.",
+    "category": "Financials",
+    "level": "beginner",
+    "related": ["Revenue (Top Line)", "Net Margin", "EPS"]
+  },
+  {
+    "term": "Net Margin",
+    "definition": "Net income ÷ revenue, as a %. The share of every sales dollar that becomes bottom-line profit.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Net Income (Bottom Line)", "Gross Margin"]
+  },
+  {
+    "term": "Operating Margin",
+    "definition": "Operating income (EBIT) ÷ revenue, as a %. Measures core operating efficiency.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Operating Income (EBIT)", "Net Margin"]
+  },
+  {
+    "term": "Diluted EPS",
+    "definition": "Earnings per share counting all shares that could be created (options, convertibles). Lower and more conservative than basic EPS.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["EPS", "Shares Outstanding"]
+  },
+  {
+    "term": "Shares Outstanding",
+    "definition": "The total number of a company's shares currently held by all investors. Net income ÷ this = EPS.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["EPS", "Share Buyback"]
+  },
+  {
+    "term": "Guidance",
+    "definition": "Management's own forecast for upcoming revenue or earnings. Often moves the stock more than the reported quarter.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Earnings Beat / Miss"]
+  },
+  {
+    "term": "Earnings Beat / Miss",
+    "definition": "Whether reported results came in above (beat) or below (miss) analysts' consensus estimates.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Guidance"]
+  },
+  {
+    "term": "Year-over-Year (YoY)",
+    "definition": "Comparing a period to the same period a year earlier, to cancel out seasonality.",
+    "category": "Financials",
+    "level": "beginner",
+    "related": ["Quarter-over-Quarter (QoQ)"]
+  },
+  {
+    "term": "Quarter-over-Quarter (QoQ)",
+    "definition": "Comparing a quarter to the immediately preceding quarter.",
+    "category": "Financials",
+    "level": "beginner",
+    "related": ["Year-over-Year (YoY)"]
+  },
+  {
+    "term": "Assets",
+    "definition": "Everything a company owns that has value — cash, inventory, equipment, receivables.",
+    "category": "Financials",
+    "level": "beginner",
+    "related": ["Liabilities", "Shareholders' Equity"]
+  },
+  {
+    "term": "Liabilities",
+    "definition": "Everything a company owes — loans, bonds, unpaid bills, wages due.",
+    "category": "Financials",
+    "level": "beginner",
+    "related": ["Assets", "Debt-to-Equity"]
+  },
+  {
+    "term": "Shareholders' Equity",
+    "definition": "What's left for owners after subtracting liabilities from assets. Also called book value.",
+    "category": "Financials",
+    "level": "beginner",
+    "related": ["Book Value", "Assets", "Liabilities"]
+  },
+  {
+    "term": "Book Value",
+    "definition": "A company's net worth on paper: total assets minus total liabilities (i.e. shareholders' equity).",
+    "category": "Fundamentals",
+    "level": "intermediate",
+    "related": ["Shareholders' Equity", "P/B Ratio"]
+  },
+  {
+    "term": "Working Capital",
+    "definition": "Current assets minus current liabilities — short-term financial breathing room.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Current Ratio", "Assets"]
+  },
+  {
+    "term": "Operating Cash Flow",
+    "definition": "Cash generated by the core business operations — often more telling than reported profit.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Free Cash Flow (FCF)", "Cash Flow Statement"]
+  },
+  {
+    "term": "Free Cash Flow (FCF)",
+    "definition": "Operating cash flow minus capital expenditure — the cash truly left over to reward shareholders or cut debt.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Operating Cash Flow", "Capital Expenditure (CapEx)"]
+  },
+  {
+    "term": "Capital Expenditure (CapEx)",
+    "definition": "Money spent on long-term physical assets like factories and equipment.",
+    "category": "Financials",
+    "level": "intermediate",
+    "related": ["Free Cash Flow (FCF)"]
+  },
+  {
+    "term": "Current Ratio",
+    "definition": "Current assets ÷ current liabilities — a quick check of whether a company can cover near-term bills (>1 is healthier).",
+    "category": "Fundamentals",
+    "level": "intermediate",
+    "related": ["Working Capital"]
+  },
+  {
+    "term": "Debt-to-Equity",
+    "definition": "Total debt ÷ shareholders' equity — how much a company relies on borrowing vs owners' money.",
+    "category": "Fundamentals",
+    "level": "intermediate",
+    "related": ["Liabilities", "Shareholders' Equity"]
+  },
+  {
+    "term": "Return on Assets (ROA)",
+    "definition": "Net income ÷ total assets — how efficiently a company turns its assets into profit.",
+    "category": "Fundamentals",
+    "level": "intermediate",
+    "related": ["ROE"]
+  },
+  {
+    "term": "Payout Ratio",
+    "definition": "The share of net income paid out as dividends. A very high ratio may be hard to sustain.",
+    "category": "Fundamentals",
+    "level": "intermediate",
+    "related": ["Dividend"]
+  },
+  {
+    "term": "Share Buyback",
+    "definition": "A company buying back its own shares, reducing the share count and lifting earnings per share.",
+    "category": "Fundamentals",
+    "level": "intermediate",
+    "related": ["Shares Outstanding", "EPS"]
+  },
+  {
+    "term": "Forward P/E",
+    "definition": "Price ÷ expected future earnings per share. Uses forecast earnings instead of past ones.",
+    "category": "Fundamentals",
+    "level": "advanced",
+    "related": ["P/E Ratio", "Guidance"]
+  },
+  {
+    "term": "Price-to-Sales (P/S)",
+    "definition": "Share price ÷ revenue per share. Useful for valuing companies that aren't yet profitable.",
+    "category": "Fundamentals",
+    "level": "intermediate",
+    "related": ["P/E Ratio", "Revenue (Top Line)"]
+  },
+  {
+    "term": "PEG Ratio",
+    "definition": "P/E ratio ÷ earnings growth rate. Puts a stock's valuation in the context of how fast it's growing.",
+    "category": "Fundamentals",
+    "level": "advanced",
+    "related": ["P/E Ratio"]
+  },
+  {
+    "term": "MACD",
+    "definition": "Moving Average Convergence Divergence — a trend-momentum indicator. A cross of its line above the signal line is read as bullish.",
+    "category": "Technical",
+    "level": "advanced",
+    "related": ["RSI", "Moving Average"]
+  },
+  {
+    "term": "Bollinger Bands",
+    "definition": "A moving average wrapped in bands set ±2 standard deviations away. They widen with volatility and narrow when it's calm.",
+    "category": "Technical",
+    "level": "advanced",
+    "related": ["Volatility", "Standard Deviation", "Moving Average"]
+  },
+  {
+    "term": "Volatility",
+    "definition": "How much and how fast a price swings. Higher volatility means bigger, less predictable moves.",
+    "category": "Technical",
+    "level": "intermediate",
+    "related": ["Bollinger Bands", "Standard Deviation"]
+  },
+  {
+    "term": "Standard Deviation",
+    "definition": "A statistical measure of how spread out values are. In markets, it's a common gauge of volatility.",
+    "category": "Technical",
+    "level": "advanced",
+    "related": ["Volatility", "Bollinger Bands"]
+  },
+  {
+    "term": "Support",
+    "definition": "A price level where buying has repeatedly stepped in, tending to halt declines.",
+    "category": "Technical",
+    "level": "intermediate",
+    "related": ["Resistance", "Chart Pattern"]
+  },
+  {
+    "term": "Resistance",
+    "definition": "A price level where selling has repeatedly capped advances.",
+    "category": "Technical",
+    "level": "intermediate",
+    "related": ["Support", "Chart Pattern"]
+  },
+  {
+    "term": "Chart Pattern",
+    "definition": "A recurring price shape (e.g. head-and-shoulders, double top, triangle) traders use to anticipate the next move.",
+    "category": "Technical",
+    "level": "advanced",
+    "related": ["Support", "Resistance"]
+  },
+  {
+    "term": "Strike Price",
+    "definition": "The fixed price at which an option lets you buy (call) or sell (put) the underlying stock.",
+    "category": "Derivatives",
+    "level": "advanced",
+    "related": ["Call Option", "Put Option", "Premium (Option)"]
+  },
+  {
+    "term": "Premium (Option)",
+    "definition": "The price paid to buy an option — and the maximum a buyer can lose.",
+    "category": "Derivatives",
+    "level": "advanced",
+    "related": ["Strike Price", "The Greeks"]
+  },
+  {
+    "term": "The Greeks",
+    "definition": "Measures of how an option's price reacts to forces: Delta (stock price), Gamma (Delta's change), Theta (time decay), Vega (volatility), Rho (rates).",
+    "category": "Derivatives",
+    "level": "advanced",
+    "related": ["Premium (Option)", "Volatility"]
+  },
+  {
+    "term": "Derivative",
+    "definition": "A contract whose value is derived from an underlying asset — e.g. options and futures.",
+    "category": "Derivatives",
+    "level": "advanced",
+    "related": ["Futures Contract", "Call Option", "Leverage"]
+  },
+  {
+    "term": "Futures Contract",
+    "definition": "A binding agreement to buy or sell an asset at a set price on a future date. Both sides are obligated.",
+    "category": "Derivatives",
+    "level": "advanced",
+    "related": ["Derivative", "Leverage", "Margin"]
+  },
+  {
+    "term": "Leverage",
+    "definition": "Using borrowed money or margin to control a larger position. It multiplies both gains and losses.",
+    "category": "Derivatives",
+    "level": "advanced",
+    "related": ["Margin", "Futures Contract"]
+  },
+  {
+    "term": "Margin",
+    "definition": "A deposit that lets you control a larger leveraged position. Falling below the required level triggers a 'margin call'.",
+    "category": "Derivatives",
+    "level": "advanced",
+    "related": ["Leverage", "Futures Contract"]
+  },
+  {
+    "term": "Correlation",
+    "definition": "How closely two assets move together: +1 = in lockstep, 0 = unrelated, −1 = opposite. Low correlation aids diversification.",
+    "category": "Risk",
+    "level": "advanced",
+    "related": ["Diversification", "Asset Allocation"]
+  },
+  {
+    "term": "Asset Allocation",
+    "definition": "How a portfolio is split across asset classes (stocks, bonds, cash). The biggest driver of long-run risk and return.",
+    "category": "Risk",
+    "level": "intermediate",
+    "related": ["Diversification", "Rebalancing"]
+  },
+  {
+    "term": "Efficient Frontier",
+    "definition": "The set of portfolios offering the highest expected return for each level of risk. Single stocks usually sit below it.",
+    "category": "Risk",
+    "level": "advanced",
+    "related": ["Asset Allocation", "Diversification"]
+  },
+  {
+    "term": "Rebalancing",
+    "definition": "Periodically returning a portfolio to its target weights — which quietly forces 'sell high, buy low'.",
+    "category": "Risk",
+    "level": "intermediate",
+    "related": ["Asset Allocation"]
+  },
+  {
+    "term": "Interest Rate",
+    "definition": "The cost of borrowing money, set largely by central banks. Higher rates are generally a headwind for stocks.",
+    "category": "Economics",
+    "level": "intermediate",
+    "related": ["Inflation"]
+  },
+  {
+    "term": "Behavioral Finance",
+    "definition": "The study of how psychological biases (fear, greed, loss aversion) drive investors to make predictable mistakes.",
+    "category": "Risk",
+    "level": "advanced",
+    "related": ["Loss Aversion"]
+  },
+  {
+    "term": "Loss Aversion",
+    "definition": "The tendency for losses to feel about twice as painful as equal gains — leading us to hold losers and cut winners.",
+    "category": "Risk",
+    "level": "advanced",
+    "related": ["Behavioral Finance"]
+  }
+]

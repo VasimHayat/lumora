@@ -1,0 +1,26 @@
+<div class="flex h-screen overflow-hidden bg-[var(--p-surface-50)] text-[var(--p-text-color)]">
+  <!-- Desktop sidebar -->
+  <div class="hidden lg:block">
+    <lum-sidebar [collapsed]="collapsed()" />
+  </div>
+
+  <!-- Mobile drawer -->
+  @if (mobileOpen()) {
+    <div class="fixed inset-0 z-40 lg:hidden">
+      <div class="absolute inset-0 bg-black/40" (click)="closeMobile()"></div>
+      <div class="absolute left-0 top-0 h-full shadow-xl">
+        <lum-sidebar [mobileOpen]="true" (navigate)="closeMobile()" />
+      </div>
+    </div>
+  }
+
+  <!-- Main column -->
+  <div class="flex min-w-0 flex-1 flex-col">
+    <lum-topbar (toggleSidebar)="toggleCollapsed()" (toggleMobile)="toggleMobile()" />
+    <main class="flex-1 overflow-y-auto">
+      <div class="mx-auto w-full max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+        <router-outlet />
+      </div>
+    </main>
+  </div>
+</div>

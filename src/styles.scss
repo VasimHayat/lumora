@@ -1,1 +1,171 @@
-/* You can add global styles to this file, and also import other style files */
+/* ============================================================
+   Lumora — global styles & brand theme
+   Palette/fonts come from the PrimeNG preset (core/theme/lumora-preset.ts)
+   which sets every --p-* variable. This file adds brand fonts, the
+   magenta→plum gradient utilities and base document defaults.
+   Layer order: tailwind base -> PrimeNG theme -> tailwind utilities
+   ============================================================ */
+@import 'primeicons/primeicons.css';
+
+@layer tailwind-base, primeng, tailwind-utilities;
+
+@layer tailwind-base {
+  @tailwind base;
+}
+
+@layer tailwind-utilities {
+  @tailwind components;
+  @tailwind utilities;
+}
+
+:root {
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Brand gradient stops (magenta -> plum) */
+  --brand-from: #a01a6d;
+  --brand-mid: #6d1147;
+  --brand-to: #2e0a22;
+  --brand-magenta: #b21e72;
+
+  --radius-card: 1.5rem;
+  --radius-control: 0.85rem;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  /* cream canvas (surface-50) in light, deep plum in dark */
+  background: var(--p-surface-50, #fbf7ef);
+  color: var(--p-text-color, #1f1a17);
+}
+
+/* Editorial serif headings — the signature of this theme */
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+/* Smooth theme transitions */
+* {
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* ── Brand gradient utilities (magenta -> plum) ─────────────── */
+.bg-brand-gradient {
+  background-image: linear-gradient(
+    95deg,
+    var(--brand-from) 0%,
+    var(--brand-mid) 50%,
+    var(--brand-to) 100%
+  );
+}
+
+.text-brand-gradient {
+  background-image: linear-gradient(95deg, var(--brand-from), var(--brand-magenta));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ── Brand mark — the conic-gradient "buddy" avatar ─────────────
+   Reusable on any page; face/eyes scale with the box size:
+     <span class="brand-mark">
+       <span class="brand-mark__face">
+         <span class="brand-mark__eye"></span><span class="brand-mark__eye"></span>
+       </span>
+     </span>
+   ------------------------------------------------------------------ */
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50% 50% 50% 30%;
+  background: conic-gradient(from 210deg, #8ad04a, #43c98a, #6b5bd6, #c23b9a, #8ad04a);
+}
+
+.brand-mark__face {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11%;
+  width: 62%;
+  height: 62%;
+  background: #14110f;
+  border-radius: 50%;
+}
+
+.brand-mark__eye {
+  width: 19%;
+  height: 19%;
+  background: #f3ece2;
+  border-radius: 50%;
+}
+
+/* Mono uppercase label, as seen above hero/section titles */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--p-primary-color, #b21e72);
+}
+
+/* Finance semantic helpers (kept independent of brand color) */
+.text-bull {
+  color: #16a34a;
+}
+.text-bear {
+  color: #dc2626;
+}
+.bg-bull-soft {
+  background: color-mix(in srgb, #16a34a 12%, transparent);
+}
+.bg-bear-soft {
+  background: color-mix(in srgb, #dc2626 12%, transparent);
+}
+
+/* Form input used by calculators & forms */
+.lum-input {
+  margin-top: 0.25rem;
+  width: 100%;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--p-content-border-color, #ecdfd3);
+  background: var(--p-content-background, #fff);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.875rem;
+  color: inherit;
+  outline: none;
+}
+.lum-input:focus {
+  border-color: var(--p-primary-color, #b21e72);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--p-primary-color, #b21e72) 12%, transparent);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--p-surface-200, #ecdfd3);
+  border-radius: 999px;
+}
+.app-dark ::-webkit-scrollbar-thumb {
+  background: var(--p-surface-200, #511f41);
+}

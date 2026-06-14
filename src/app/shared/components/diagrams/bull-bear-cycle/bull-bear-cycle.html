@@ -1,0 +1,53 @@
+<div
+  class="rounded-2xl border border-[var(--p-content-border-color)] bg-[var(--p-content-background)] p-4 shadow-sm"
+>
+  <svg viewBox="0 0 760 330" class="w-full" preserveAspectRatio="xMidYMid meet">
+    <defs>
+      <linearGradient id="bullFill" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#16a34a" stop-opacity="0.18" />
+        <stop offset="100%" stop-color="#16a34a" stop-opacity="0" />
+      </linearGradient>
+      <linearGradient id="bearFill" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#dc2626" stop-opacity="0.18" />
+        <stop offset="100%" stop-color="#dc2626" stop-opacity="0" />
+      </linearGradient>
+    </defs>
+
+    <!-- baseline -->
+    <line x1="40" y1="270" x2="720" y2="270" stroke="var(--p-content-border-color)" stroke-width="1" />
+
+    <!-- filled areas -->
+    <path d="M60,250 C160,250 200,90 300,70 L300,270 L60,270 Z" fill="url(#bullFill)" />
+    <path d="M300,70 C400,50 420,250 520,250 L520,270 L300,270 Z" fill="url(#bearFill)" />
+    <path d="M520,250 C600,250 620,130 700,110 L700,270 L520,270 Z" fill="url(#bullFill)" />
+
+    <!-- curve segments -->
+    <path d="M60,250 C160,250 200,90 300,70" fill="none" [attr.stroke]="bull" stroke-width="3" stroke-linecap="round" />
+    <path d="M300,70 C400,50 420,250 520,250" fill="none" [attr.stroke]="bear" stroke-width="3" stroke-linecap="round" />
+    <path d="M520,250 C600,250 620,130 700,110" fill="none" [attr.stroke]="bull" stroke-width="3" stroke-linecap="round" />
+
+    <!-- peak / trough markers -->
+    <circle cx="300" cy="70" r="5" [attr.fill]="bear" />
+    <circle cx="520" cy="250" r="5" [attr.fill]="bull" />
+
+    <!-- emotion labels -->
+    <g font-size="11" fill="var(--p-text-muted-color)" text-anchor="middle">
+      <text x="150" y="205">Optimism</text>
+      <text x="300" y="55" [attr.fill]="bear" font-weight="600">Euphoria 🎉 (top)</text>
+      <text x="395" y="120">Anxiety</text>
+      <text x="470" y="225">Fear</text>
+      <text x="520" y="278" [attr.fill]="bull" font-weight="600">Capitulation 😱 (bottom)</text>
+      <text x="650" y="160">Hope</text>
+    </g>
+
+    <!-- phase labels -->
+    <g font-size="13" font-weight="700" text-anchor="middle">
+      <text x="180" y="305" [attr.fill]="bull">🐂 BULL MARKET</text>
+      <text x="410" y="305" [attr.fill]="bear">🐻 BEAR MARKET</text>
+      <text x="640" y="305" [attr.fill]="bull">🐂 RECOVERY</text>
+    </g>
+
+    <!-- axis hint -->
+    <text x="40" y="300" font-size="10" fill="var(--p-text-muted-color)">price →</text>
+  </svg>
+</div>

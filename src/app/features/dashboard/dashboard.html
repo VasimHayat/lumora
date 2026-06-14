@@ -1,0 +1,163 @@
+<!-- Welcome -->
+<div class="mb-6 flex flex-wrap items-end justify-between gap-3">
+  <div>
+    <p class="eyebrow mb-2">Your dashboard</p>
+    <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">
+      Welcome to <span class="text-brand-gradient">Lumora</span>
+    </h1>
+    <p class="mt-1 text-[var(--p-text-muted-color)]">
+      Your visual guide to the stock market — learn, practice, and track your progress.
+    </p>
+  </div>
+  <a
+    routerLink="/learn"
+    class="inline-flex items-center gap-2 rounded-xl bg-[var(--p-primary-color)] px-4 py-2.5 text-sm font-semibold text-[var(--p-primary-contrast-color)] hover:opacity-90"
+  >
+    <i class="pi pi-book"></i> Go to lessons
+  </a>
+</div>
+
+<!-- Market status -->
+<div class="mb-3 flex items-center gap-2">
+  <span class="text-sm font-semibold text-[var(--p-text-muted-color)]">Market snapshot</span>
+  @if (market.isLive()) {
+    <span class="inline-flex items-center gap-1.5 rounded-full bg-bull-soft px-2.5 py-0.5 text-[11px] font-semibold text-bull">
+      <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-bull"></span> Live
+    </span>
+  } @else {
+    <span class="inline-flex items-center gap-1.5 rounded-full bg-[var(--p-content-hover-background)] px-2.5 py-0.5 text-[11px] font-semibold text-[var(--p-text-muted-color)]">
+      Sample
+    </span>
+  }
+  @if (market.loading()) {
+    <i class="pi pi-spin pi-spinner text-xs text-[var(--p-text-muted-color)]"></i>
+  }
+</div>
+
+<!-- Index KPIs -->
+@if (market.indices().length) {
+  <div class="mb-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
+    @for (idx of market.indices(); track idx.symbol) {
+      <lum-kpi-tile
+        [label]="idx.name"
+        [value]="idx.value | number: '1.2-2'"
+        [change]="idx.changePct"
+        [sub]="idx.symbol"
+        icon="pi pi-chart-line"
+      />
+    }
+  </div>
+}
+
+<div class="grid grid-cols-1 gap-6 lg:grid-cols-3">
+  <!-- Market chart -->
+  <div class="lg:col-span-2">
+    @if (market.indices().length) {
+      <lum-chart-card [spec]="indexChart()" [height]="300" />
+    } @else {
+      <div
+        class="flex h-full min-h-[300px] flex-col items-center justify-center rounded-2xl border border-dashed border-[var(--p-content-border-color)] bg-[var(--p-content-background)] p-6 text-center"
+      >
+        <i class="pi pi-info-circle text-2xl text-[var(--p-text-muted-color)]"></i>
+        <p class="mt-3 text-sm font-semibold">Index chart unavailable</p>
+        <p class="mt-1 text-xs text-[var(--p-text-muted-color)]">
+          This data provider doesn't offer a Nifty/Sensex feed — live stock movers are shown below.
+        </p>
+      </div>
+    }
+  </div>
+
+  <!-- Continue learning -->
+  <div
+    class="flex flex-col rounded-2xl border border-[var(--p-content-border-color)] bg-[var(--p-content-background)] p-5 shadow-sm"
+  >
+    <h2 class="mb-1 text-sm font-semibold text-[var(--p-text-muted-color)]">Continue learning</h2>
+    @if (nextLesson(); as nl) {
+      <div class="flex-1">
+        <div class="mt-1 text-lg font-bold">{{ nl.title }}</div>
+        <div class="text-xs text-[var(--p-text-muted-color)]">{{ nl.moduleTitle }} · {{ nl.durationMin }} min</div>
+      </div>
+      <a
+        [routerLink]="['/learn', 'lesson', nl.id]"
+        class="mt-4 inline-flex items-center justify-center gap-2 rounded-xl bg-[var(--p-primary-color)] px-4 py-2.5 text-sm font-semibold text-[var(--p-primary-contrast-color)] hover:opacity-90"
+      >
+        <i class="pi pi-play"></i> Resume
+      </a>
+    } @else {
+      <div class="flex flex-1 flex-col items-center justify-center text-center">
+        <i class="pi pi-check-circle text-3xl text-bull"></i>
+        <p class="mt-2 text-sm font-semibold">All lessons complete! 🎉</p>
+      </div>
+    }
+
+    <div class="mt-4 border-t border-[var(--p-content-border-color)] pt-4">
+      <div class="flex items-center justify-between text-xs">
+        <span class="text-[var(--p-text-muted-color)]">Overall progress</span>
+        <span class="font-bold text-[var(--p-primary-color)]">{{ overallPct() }}%</span>
+      </div>
+      <div class="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-[var(--p-content-border-color)]">
+        <div
+          class="bg-brand-gradient h-full rounded-full"
+          [style.width.%]="overallPct()"
+        ></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Movers -->
+<div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+  <div class="rounded-2xl border border-[var(--p-content-border-color)] bg-[var(--p-content-background)] p-5 shadow-sm">
+    <h2 class="mb-3 flex items-center gap-2 text-sm font-semibold">
+      <i class="pi pi-arrow-up-right text-bull"></i> Top gainers
+    </h2>
+    <ul class="space-y-2">
+      @for (s of gainers(); track s.symbol) {
+        <li class="flex items-center justify-between text-sm">
+          <span class="font-semibold">{{ s.symbol }}</span>
+          <span class="text-[var(--p-text-muted-color)]">{{ s.price | number: '1.2-2' }}</span>
+          <span class="font-semibold text-bull">{{ s.changePct | percentChange }}</span>
+        </li>
+      }
+    </ul>
+  </div>
+  <div class="rounded-2xl border border-[var(--p-content-border-color)] bg-[var(--p-content-background)] p-5 shadow-sm">
+    <h2 class="mb-3 flex items-center gap-2 text-sm font-semibold">
+      <i class="pi pi-arrow-down-right text-bear"></i> Top losers
+    </h2>
+    <ul class="space-y-2">
+      @for (s of losers(); track s.symbol) {
+        <li class="flex items-center justify-between text-sm">
+          <span class="font-semibold">{{ s.symbol }}</span>
+          <span class="text-[var(--p-text-muted-color)]">{{ s.price | number: '1.2-2' }}</span>
+          <span class="font-semibold text-bear">{{ s.changePct | percentChange }}</span>
+        </li>
+      }
+    </ul>
+  </div>
+</div>
+
+<!-- Module quick links -->
+<h2 class="mb-3 mt-8 text-lg font-bold">Explore modules</h2>
+<div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+  @for (m of modules(); track m.id) {
+    <a
+      routerLink="/learn"
+      class="group rounded-2xl border border-[var(--p-content-border-color)] bg-[var(--p-content-background)] p-5 shadow-sm transition-transform hover:-translate-y-0.5"
+    >
+      <span class="grid h-11 w-11 place-items-center rounded-xl text-white" [style.background]="m.accent">
+        <i [class]="m.icon" class="text-lg"></i>
+      </span>
+      <div class="mt-3 font-bold">{{ m.title }}</div>
+      <p class="mt-1 line-clamp-2 text-xs text-[var(--p-text-muted-color)]">{{ m.description }}</p>
+      <div class="mt-3 text-xs font-semibold text-[var(--p-primary-color)]">
+        {{ m.lessons.length }} lessons <i class="pi pi-arrow-right ml-1 text-[10px]"></i>
+      </div>
+    </a>
+  }
+</div>
+
+<!-- Disclaimer -->
+<p class="mt-8 text-center text-xs text-[var(--p-text-muted-color)]">
+  ⚠️ Lumora is an educational app. Market data shown is illustrative and not investment advice.
+</p>

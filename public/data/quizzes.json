@@ -1,0 +1,565 @@
+[
+  {
+    "id": "quiz-ohlc",
+    "title": "Reading a Stock Quote",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "On a green (bullish) candlestick, where is the closing price?",
+        "options": [
+          "At the bottom of the body",
+          "At the top of the body",
+          "At the tip of the lower wick",
+          "At the tip of the upper wick"
+        ],
+        "correctIndex": 1,
+        "explanation": "When a candle is green, price closed higher than it opened — so the close sits at the top of the body and the open at the bottom."
+      },
+      {
+        "id": "q2",
+        "question": "What does the upper wick (shadow) of a candlestick represent?",
+        "options": [
+          "The opening price",
+          "The average price",
+          "The highest price reached during the period",
+          "The total volume traded"
+        ],
+        "correctIndex": 2,
+        "explanation": "The thin line above the body marks the High — the highest price touched before sellers pushed it back down."
+      },
+      {
+        "id": "q3",
+        "question": "A sudden price move on very high volume usually signals…",
+        "options": [
+          "A weak move likely to reverse",
+          "Strong conviction behind the move",
+          "That the market is closed",
+          "Nothing — volume is irrelevant"
+        ],
+        "correctIndex": 1,
+        "explanation": "Volume is the fuel behind price. A big move on high volume reflects strong participation and conviction; the same move on low volume is less trustworthy."
+      }
+    ]
+  },
+  {
+    "id": "quiz-basics",
+    "title": "Stock Market Foundations",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What do you actually own when you buy one share of a company?",
+        "options": [
+          "A loan you gave the company",
+          "A tiny slice of ownership in the business",
+          "A guarantee of profit",
+          "The company's products"
+        ],
+        "correctIndex": 1,
+        "explanation": "A share is a unit of ownership (equity). You own a fraction of the company and a claim on its future profits."
+      },
+      {
+        "id": "q2",
+        "question": "The 'spread' is the difference between…",
+        "options": [
+          "Today's high and low",
+          "The bid and the ask price",
+          "Two different stocks",
+          "Open and close"
+        ],
+        "correctIndex": 1,
+        "explanation": "The spread is ask minus bid. A tight spread generally means high liquidity and lower trading cost."
+      }
+    ]
+  },
+  {
+    "id": "quiz-money",
+    "title": "What Is Money?",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What gives modern fiat money its value?",
+        "options": [
+          "It is backed by gold in a vault",
+          "Government decree and collective trust",
+          "The paper it's printed on",
+          "A guarantee from your bank to grow it"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fiat money isn't backed by a commodity. It has value because the government declares it legal tender and everyone trusts it will be accepted."
+      },
+      {
+        "id": "q2",
+        "question": "Which of these is NOT one of the three jobs of money?",
+        "options": [
+          "Medium of exchange",
+          "Unit of account",
+          "Store of value",
+          "Generator of guaranteed profit"
+        ],
+        "correctIndex": 3,
+        "explanation": "Money is a medium of exchange, a unit of account, and a store of value — but it guarantees no profit. Left as cash it actually loses value to inflation."
+      }
+    ]
+  },
+  {
+    "id": "quiz-inflation",
+    "title": "Inflation & Purchasing Power",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Your investment earns 6% in a year while inflation is 4%. Roughly what is your real return?",
+        "options": ["10%", "6%", "About 2%", "−4%"],
+        "correctIndex": 2,
+        "explanation": "Real return ≈ nominal − inflation = 6% − 4% = ~2%. Only the real return grows your actual purchasing power."
+      },
+      {
+        "id": "q2",
+        "question": "Over time, inflation causes the purchasing power of idle cash to…",
+        "options": [
+          "Rise steadily",
+          "Stay exactly the same",
+          "Fall",
+          "Double every 10 years"
+        ],
+        "correctIndex": 2,
+        "explanation": "As prices rise, each unit of cash buys less — so the purchasing power of money sitting idle falls year after year."
+      }
+    ]
+  },
+  {
+    "id": "quiz-tvm",
+    "title": "The Time Value of Money",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Using the Rule of 72, about how long does money take to double at an 6% annual return?",
+        "options": ["About 6 years", "About 12 years", "About 24 years", "About 60 years"],
+        "correctIndex": 1,
+        "explanation": "72 ÷ 6 = 12, so money roughly doubles in 12 years at 6% a year."
+      },
+      {
+        "id": "q2",
+        "question": "Why is a dollar today worth more than the same dollar a year from now?",
+        "options": [
+          "Because banknotes wear out",
+          "Because it can be invested today and start earning immediately",
+          "Because the government says so",
+          "It isn't — they're always equal"
+        ],
+        "correctIndex": 1,
+        "explanation": "Today's dollar can be put to work right away and compound, so it's worth more than a dollar received later."
+      }
+    ]
+  },
+  {
+    "id": "quiz-indices",
+    "title": "Market Indices Explained",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Most well-known stock market indices are weighted by…",
+        "options": [
+          "Share price",
+          "Market capitalization",
+          "Alphabetical order",
+          "Every stock equally"
+        ],
+        "correctIndex": 1,
+        "explanation": "Most major indices are market-cap weighted, so larger companies have a bigger influence on the index's movement."
+      },
+      {
+        "id": "q2",
+        "question": "When the news says 'the market was up 1% today,' it usually means…",
+        "options": [
+          "Every single stock rose 1%",
+          "A major index rose about 1%",
+          "Trading volume rose 1%",
+          "Inflation rose 1%"
+        ],
+        "correctIndex": 1,
+        "explanation": "'The market' is shorthand for a major index. Individual stocks can move very differently from the index."
+      }
+    ]
+  },
+  {
+    "id": "quiz-bullbear",
+    "title": "Bull vs Bear Markets",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "A bear market is commonly defined as a decline of at least…",
+        "options": ["5% from recent highs", "10% from recent highs", "20% from recent highs", "50% from recent highs"],
+        "correctIndex": 2,
+        "explanation": "A drop of 20% or more from recent highs is the common definition of a bear market. A ~10% drop is usually called a 'correction'."
+      },
+      {
+        "id": "q2",
+        "question": "According to the market's emotional cycle, risk to investors is usually highest when sentiment is…",
+        "options": [
+          "Fearful and pessimistic",
+          "Calm and neutral",
+          "Euphoric — everyone is optimistic",
+          "Bored"
+        ],
+        "correctIndex": 2,
+        "explanation": "Bull markets die on euphoria. When everyone is certain prices can only rise, valuations are stretched and risk is at its peak."
+      }
+    ]
+  },
+  {
+    "id": "quiz-earnings-report",
+    "title": "Reading an Earnings Report",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "A company reports higher profit than last year, yet the stock falls. The most likely reason is…",
+        "options": [
+          "Profit doesn't affect stock prices",
+          "It still missed analyst expectations or gave weak guidance",
+          "Higher profit is always bad",
+          "The market was closed"
+        ],
+        "correctIndex": 1,
+        "explanation": "Markets trade on expectations vs reality. Beating last year isn't enough — results are judged against what analysts already expected, plus the forward guidance."
+      },
+      {
+        "id": "q2",
+        "question": "Why are results usually compared Year-over-Year (YoY)?",
+        "options": [
+          "It makes numbers look bigger",
+          "It cancels out seasonality by comparing the same quarter last year",
+          "It's required by law",
+          "Because quarters have different lengths"
+        ],
+        "correctIndex": 1,
+        "explanation": "Comparing a quarter to the same quarter a year earlier removes seasonal effects (like holiday sales), giving a cleaner read on real growth."
+      },
+      {
+        "id": "q3",
+        "question": "Which of these is NOT one of the three financial statements?",
+        "options": ["Income statement", "Balance sheet", "Cash flow statement", "The earnings call"],
+        "correctIndex": 3,
+        "explanation": "The earnings call is a live Q&A, not a financial statement. The three statements are the income statement, balance sheet and cash flow statement."
+      }
+    ]
+  },
+  {
+    "id": "quiz-income-statement",
+    "title": "The Income Statement",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Gross Profit is calculated as…",
+        "options": [
+          "Revenue − all expenses",
+          "Revenue − Cost of Goods Sold (COGS)",
+          "Net income + tax",
+          "Revenue ÷ shares"
+        ],
+        "correctIndex": 1,
+        "explanation": "Gross profit = Revenue − COGS. It's what's left after the direct cost of producing what you sold, before operating expenses."
+      },
+      {
+        "id": "q2",
+        "question": "A company has revenue of $1,000 and net income of $150. Its net margin is…",
+        "options": ["1.5%", "15%", "85%", "150%"],
+        "correctIndex": 1,
+        "explanation": "Net margin = net income ÷ revenue = 150 ÷ 1,000 = 15%."
+      },
+      {
+        "id": "q3",
+        "question": "Compared with basic EPS, diluted EPS is usually…",
+        "options": [
+          "Higher, because it ignores options",
+          "Lower, because it counts shares that could be created",
+          "Exactly the same",
+          "Unrelated to share count"
+        ],
+        "correctIndex": 1,
+        "explanation": "Diluted EPS includes potential shares from options and convertibles, increasing the share count — so it's lower and more conservative."
+      }
+    ]
+  },
+  {
+    "id": "quiz-balance-cashflow",
+    "title": "Balance Sheet & Cash Flow",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "The accounting equation that the balance sheet must satisfy is…",
+        "options": [
+          "Assets = Liabilities − Equity",
+          "Assets = Liabilities + Equity",
+          "Equity = Assets + Liabilities",
+          "Revenue = Assets + Equity"
+        ],
+        "correctIndex": 1,
+        "explanation": "Assets = Liabilities + Equity. What a company owns is funded either by what it owes (liabilities) or by owners' money (equity)."
+      },
+      {
+        "id": "q2",
+        "question": "Free Cash Flow (FCF) is defined as…",
+        "options": [
+          "Revenue − COGS",
+          "Operating cash flow − capital expenditures (CapEx)",
+          "Net income + dividends",
+          "Total assets − total liabilities"
+        ],
+        "correctIndex": 1,
+        "explanation": "FCF = operating cash flow − CapEx: the cash left over after keeping the business running, available for dividends, buybacks or debt repayment."
+      },
+      {
+        "id": "q3",
+        "question": "Which statement shows what a company owns and owes at a single moment in time?",
+        "options": ["Income statement", "Balance sheet", "Cash flow statement", "Earnings call transcript"],
+        "correctIndex": 1,
+        "explanation": "The balance sheet is a point-in-time snapshot of assets, liabilities and equity. The income and cash flow statements cover a period."
+      }
+    ]
+  },
+  {
+    "id": "quiz-indicators",
+    "title": "RSI & MACD",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "An RSI reading above 70 typically signals that a stock is…",
+        "options": ["Oversold", "Overbought", "Fairly valued", "About to be delisted"],
+        "correctIndex": 1,
+        "explanation": "RSI runs 0–100. Above 70 is the overbought zone (possibly stretched); below 30 is oversold. It's a clue, not an automatic sell."
+      },
+      {
+        "id": "q2",
+        "question": "When the MACD line crosses above its signal line, it suggests…",
+        "options": [
+          "A bullish shift in momentum",
+          "The company missed earnings",
+          "Volatility is zero",
+          "A guaranteed price rise"
+        ],
+        "correctIndex": 0,
+        "explanation": "A MACD line crossing above its signal line is read as upward momentum building. Like all indicators, it confirms rather than guarantees."
+      }
+    ]
+  },
+  {
+    "id": "quiz-bollinger",
+    "title": "Bollinger Bands",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Bollinger Bands widen when…",
+        "options": ["Volatility increases", "Volume disappears", "The market closes", "Prices stop moving"],
+        "correctIndex": 0,
+        "explanation": "The bands are set a number of standard deviations from a moving average, so they widen as volatility (price swings) increases and narrow when it falls."
+      },
+      {
+        "id": "q2",
+        "question": "A Bollinger 'squeeze' (very narrow bands) often precedes…",
+        "options": [
+          "A big move — though not necessarily in a known direction",
+          "A guaranteed rise",
+          "A dividend payment",
+          "Nothing ever happens after a squeeze"
+        ],
+        "correctIndex": 0,
+        "explanation": "Low volatility tends not to last. A squeeze signals a potential breakout is coming, but the bands don't tell you which way."
+      }
+    ]
+  },
+  {
+    "id": "quiz-patterns",
+    "title": "Chart Patterns",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "A head-and-shoulders pattern most often signals…",
+        "options": [
+          "A continuation of the uptrend",
+          "A likely trend reversal (a top forming)",
+          "A dividend increase",
+          "Lower trading volume"
+        ],
+        "correctIndex": 1,
+        "explanation": "Head-and-shoulders is a classic reversal pattern. A break below the neckline suggests an uptrend is reversing to a downtrend."
+      },
+      {
+        "id": "q2",
+        "question": "A chart pattern is considered confirmed when…",
+        "options": [
+          "You can see it forming",
+          "Price breaks the key level (neckline/support), ideally on rising volume",
+          "An analyst mentions it",
+          "It appears on a weekend"
+        ],
+        "correctIndex": 1,
+        "explanation": "Patterns are only actionable once price breaks the trigger level. Waiting for the confirming break (with volume) avoids acting on a shape that never completes."
+      }
+    ]
+  },
+  {
+    "id": "quiz-options",
+    "title": "Options Basics",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "For someone who BUYS an option, the maximum possible loss is…",
+        "options": [
+          "Unlimited",
+          "The premium they paid",
+          "The strike price",
+          "100 shares' value"
+        ],
+        "correctIndex": 1,
+        "explanation": "An option buyer can lose at most the premium paid — the option simply expires worthless. (Option sellers, by contrast, can face much larger losses.)"
+      },
+      {
+        "id": "q2",
+        "question": "A call option gives the holder the right to…",
+        "options": [
+          "Sell at the strike price",
+          "Buy at the strike price",
+          "Receive a dividend",
+          "Vote at the AGM"
+        ],
+        "correctIndex": 1,
+        "explanation": "A call is the right (not obligation) to BUY at the strike. A put is the right to sell."
+      }
+    ]
+  },
+  {
+    "id": "quiz-greeks",
+    "title": "Payoffs & The Greeks",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which Greek measures an option's sensitivity to the passage of time (time decay)?",
+        "options": ["Delta", "Vega", "Theta", "Gamma"],
+        "correctIndex": 2,
+        "explanation": "Theta is time decay — the value an option loses each day, all else equal. It works against option buyers."
+      },
+      {
+        "id": "q2",
+        "question": "The break-even price for a long call is…",
+        "options": [
+          "The strike price",
+          "Strike price + premium paid",
+          "Strike price − premium paid",
+          "The current stock price"
+        ],
+        "correctIndex": 1,
+        "explanation": "A call only profits once price clears the strike AND covers the premium, so break-even = strike + premium."
+      }
+    ]
+  },
+  {
+    "id": "quiz-futures",
+    "title": "Futures & Leverage",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Compared with buying an option, a futures contract…",
+        "options": [
+          "Is a right with no obligation",
+          "Obligates both parties to transact",
+          "Can never lose money",
+          "Has no expiry"
+        ],
+        "correctIndex": 1,
+        "explanation": "Unlike an option buyer (who holds a right), both sides of a futures contract are obligated to follow through at expiry."
+      },
+      {
+        "id": "q2",
+        "question": "With 10× leverage, a 5% adverse move in the underlying means roughly…",
+        "options": [
+          "A 0.5% loss on your margin",
+          "A 5% loss on your margin",
+          "A 50% loss on your margin",
+          "No loss at all"
+        ],
+        "correctIndex": 2,
+        "explanation": "Leverage multiplies both directions: 10 × 5% = ~50% of your posted margin. This is why leverage is so dangerous."
+      }
+    ]
+  },
+  {
+    "id": "quiz-portfolio",
+    "title": "Portfolio Theory",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Combining assets with low or negative correlation tends to…",
+        "options": [
+          "Increase overall portfolio risk",
+          "Reduce overall portfolio swings",
+          "Guarantee higher returns",
+          "Have no effect"
+        ],
+        "correctIndex": 1,
+        "explanation": "When holdings don't move in lockstep, their ups and downs partly cancel out — lowering total volatility without necessarily lowering expected return."
+      },
+      {
+        "id": "q2",
+        "question": "The efficient frontier represents…",
+        "options": [
+          "The riskiest possible portfolios",
+          "The highest return for each level of risk",
+          "A single best stock",
+          "The lowest-fee funds"
+        ],
+        "correctIndex": 1,
+        "explanation": "The efficient frontier is the set of portfolios offering the maximum expected return for a given level of risk. Single stocks usually sit below it."
+      }
+    ]
+  },
+  {
+    "id": "quiz-macro",
+    "title": "Macro & Interest Rates",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "When central banks raise interest rates, stocks — especially growth stocks — usually face…",
+        "options": ["A tailwind", "A headwind", "No effect", "Automatic gains"],
+        "correctIndex": 1,
+        "explanation": "Higher rates make borrowing costlier and bonds more attractive, and they lower the present value of future profits — a headwind, hitting growth stocks hardest."
+      },
+      {
+        "id": "q2",
+        "question": "In a 'risk-off' environment, money tends to flow…",
+        "options": [
+          "Into speculative stocks",
+          "Into safe havens like cash and government bonds",
+          "Out of the banking system",
+          "Into a single stock"
+        ],
+        "correctIndex": 1,
+        "explanation": "When fear rises (risk-off), investors rotate from riskier stocks toward safe havens such as cash and high-quality government bonds."
+      }
+    ]
+  },
+  {
+    "id": "quiz-psychology",
+    "title": "Trading Psychology",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Loss aversion describes the tendency for…",
+        "options": [
+          "Gains to feel better than losses hurt",
+          "Losses to hurt more than equal gains feel good",
+          "Investors to ignore losses entirely",
+          "Prices to always recover"
+        ],
+        "correctIndex": 1,
+        "explanation": "Loss aversion means a loss is felt roughly twice as intensely as an equivalent gain — pushing people to hold losers too long and cut winners too early."
+      },
+      {
+        "id": "q2",
+        "question": "According to the market's emotional cycle, the point of MAXIMUM risk usually comes at…",
+        "options": ["Capitulation", "Euphoria", "Anxiety", "Hope"],
+        "correctIndex": 1,
+        "explanation": "Risk is highest at euphoria — when optimism is universal and prices are stretched. Maximum opportunity tends to come at capitulation, when fear peaks."
+      }
+    ]
+  }
+]

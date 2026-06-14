@@ -1,0 +1,76 @@
+<div
+  class="rounded-2xl border border-[var(--p-content-border-color)] bg-[var(--p-content-background)] p-4 shadow-sm"
+>
+  @if (title()) {
+    <div class="mb-2 flex items-center justify-between">
+      <span class="text-sm font-semibold">{{ title() }}</span>
+      <span class="flex items-center gap-3 text-xs text-[var(--p-text-muted-color)]">
+        <span class="flex items-center gap-1"
+          ><span class="h-2 w-2 rounded-sm" [style.background]="bullColor"></span> Up</span
+        >
+        <span class="flex items-center gap-1"
+          ><span class="h-2 w-2 rounded-sm" [style.background]="bearColor"></span> Down</span
+        >
+      </span>
+    </div>
+  }
+
+  <svg [attr.viewBox]="'0 0 ' + W + ' ' + H" class="w-full" preserveAspectRatio="xMidYMid meet">
+    <!-- gridlines + price labels -->
+    @for (t of yTicks(); track t.price) {
+      <line
+        [attr.x1]="padL"
+        [attr.x2]="W - padR"
+        [attr.y1]="t.y"
+        [attr.y2]="t.y"
+        stroke="var(--p-content-border-color)"
+        stroke-width="1"
+        stroke-dasharray="3 4"
+      />
+      <text
+        [attr.x]="padL - 8"
+        [attr.y]="t.y + 4"
+        text-anchor="end"
+        font-size="11"
+        fill="var(--p-text-muted-color)"
+      >
+        {{ t.price | number: '1.0-0' }}
+      </text>
+    }
+
+    <!-- candles -->
+    @for (c of drawn(); track c.label) {
+      <g>
+        <line
+          [attr.x1]="c.x"
+          [attr.x2]="c.x"
+          [attr.y1]="c.wickTop"
+          [attr.y2]="c.wickBottom"
+          [attr.stroke]="c.bull ? bullColor : bearColor"
+          stroke-width="1.5"
+        />
+        <rect
+          [attr.x]="c.x - c.bodyW / 2"
+          [attr.y]="c.bodyTop"
+          [attr.width]="c.bodyW"
+          [attr.height]="c.bodyH"
+          [attr.fill]="c.bull ? bullColor : bearColor"
+          rx="1.5"
+        >
+          <title>
+            {{ c.label }} — O {{ c.raw.o }} H {{ c.raw.h }} L {{ c.raw.l }} C {{ c.raw.c }}
+          </title>
+        </rect>
+        <text
+          [attr.x]="c.x"
+          [attr.y]="H - 8"
+          text-anchor="middle"
+          font-size="10"
+          fill="var(--p-text-muted-color)"
+        >
+          {{ c.label }}
+        </text>
+      </g>
+    }
+  </svg>
+</div>

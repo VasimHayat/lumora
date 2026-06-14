@@ -1,0 +1,66 @@
+<div class="mb-6">
+  <p class="eyebrow mb-2">Reference</p>
+  <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Glossary</h1>
+  <p class="mt-1 text-[var(--p-text-muted-color)]">
+    Every term explained in plain English. {{ terms().length }} entries.
+  </p>
+</div>
+
+<!-- Search -->
+<div class="relative mb-4">
+  <i class="pi pi-search pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-sm text-[var(--p-text-muted-color)]"></i>
+  <input
+    type="text"
+    [ngModel]="query()"
+    (ngModelChange)="query.set($event)"
+    placeholder="Search terms or definitions…"
+    class="w-full rounded-xl border border-[var(--p-content-border-color)] bg-[var(--p-content-background)] py-2.5 pl-9 pr-3 text-sm outline-none focus:border-[var(--p-primary-color)]"
+  />
+</div>
+
+<!-- Category chips -->
+<div class="mb-6 flex flex-wrap gap-2">
+  @for (c of categories(); track c) {
+    <button
+      type="button"
+      (click)="setCategory(c)"
+      class="rounded-full px-3 py-1.5 text-xs font-semibold transition-colors"
+      [class]="
+        activeCategory() === c
+          ? 'bg-[var(--p-primary-color)] text-[var(--p-primary-contrast-color)]'
+          : 'bg-[var(--p-content-hover-background)] text-[var(--p-text-color)] hover:bg-[var(--p-content-border-color)]'
+      "
+    >
+      {{ c }}
+    </button>
+  }
+</div>
+
+<!-- Terms -->
+@if (filtered().length) {
+  <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+    @for (t of filtered(); track t.term) {
+      <div class="rounded-2xl border border-[var(--p-content-border-color)] bg-[var(--p-content-background)] p-4 shadow-sm">
+        <div class="mb-1.5 flex items-start justify-between gap-2">
+          <h3 class="font-bold">{{ t.term }}</h3>
+          <lum-level-badge [level]="t.level" />
+        </div>
+        <p class="text-sm leading-relaxed text-[var(--p-text-muted-color)]">{{ t.definition }}</p>
+        @if (t.related?.length) {
+          <div class="mt-2.5 flex flex-wrap gap-1.5">
+            @for (r of t.related; track r) {
+              <span class="rounded-md bg-[var(--p-content-hover-background)] px-2 py-0.5 text-[11px] text-[var(--p-text-muted-color)]">
+                {{ r }}
+              </span>
+            }
+          </div>
+        }
+      </div>
+    }
+  </div>
+} @else {
+  <div class="grid place-items-center py-20 text-center text-[var(--p-text-muted-color)]">
+    <i class="pi pi-inbox text-3xl"></i>
+    <p class="mt-2">No terms match your search.</p>
+  </div>
+}

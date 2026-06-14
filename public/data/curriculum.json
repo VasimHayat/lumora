@@ -1,0 +1,1207 @@
+{
+  "modules": [
+    {
+      "id": "foundations",
+      "title": "Foundations",
+      "description": "Start here. Money, inflation and the time value of money, then what stocks are, how the market works, indices, bull vs bear, and how orders are placed.",
+      "level": "beginner",
+      "icon": "pi pi-flag",
+      "accent": "#b21e72",
+      "lessons": [
+        { "id": "what-is-money", "title": "What Is Money?", "durationMin": 6 },
+        { "id": "inflation", "title": "Inflation & Purchasing Power", "durationMin": 7 },
+        { "id": "time-value-of-money", "title": "The Time Value of Money", "durationMin": 8 },
+        { "id": "what-is-a-stock", "title": "What Is a Stock?", "durationMin": 5 },
+        { "id": "how-market-works", "title": "How the Stock Market Works", "durationMin": 6 },
+        { "id": "market-indices", "title": "Market Indices Explained", "durationMin": 7 },
+        { "id": "bull-bear-markets", "title": "Bull vs Bear Markets", "durationMin": 6 },
+        { "id": "bid-ask-orderbook", "title": "Bid, Ask & the Order Book", "durationMin": 6 },
+        { "id": "reading-a-quote", "title": "Reading a Quote — OHLC & Volume", "durationMin": 9 },
+        { "id": "order-types", "title": "Order Types — Market, Limit & Stop", "durationMin": 7 }
+      ]
+    },
+    {
+      "id": "analysis",
+      "title": "Analysis Basics",
+      "description": "Read a company's results line by line, judge it with fundamentals, follow trends with candlesticks and moving averages, and respect risk.",
+      "level": "intermediate",
+      "icon": "pi pi-chart-bar",
+      "accent": "#f59e0b",
+      "lessons": [
+        { "id": "earnings-report", "title": "How to Read a Company's Earnings Report", "durationMin": 8 },
+        { "id": "income-statement", "title": "The Income Statement, Line by Line", "durationMin": 9 },
+        { "id": "balance-sheet-cashflow", "title": "Balance Sheet & Cash Flow", "durationMin": 9 },
+        { "id": "fundamental-analysis", "title": "Fundamental Analysis & Key Ratios", "durationMin": 8 },
+        { "id": "candlestick-trends", "title": "Candlestick Charts & Trends", "durationMin": 7 },
+        { "id": "moving-averages", "title": "Moving Averages", "durationMin": 7 },
+        { "id": "risk-reward", "title": "Risk & Reward Basics", "durationMin": 6 }
+      ]
+    },
+    {
+      "id": "advanced",
+      "title": "Advanced",
+      "description": "Momentum & volatility indicators, chart patterns, options and the Greeks, futures & leverage, portfolio theory, macro forces, and the psychology that makes or breaks investors.",
+      "level": "advanced",
+      "icon": "pi pi-bolt",
+      "accent": "#dc2626",
+      "lessons": [
+        { "id": "indicators-rsi-macd", "title": "Momentum Indicators — RSI & MACD", "durationMin": 9 },
+        { "id": "bollinger-bands", "title": "Bollinger Bands & Volatility", "durationMin": 8 },
+        { "id": "chart-patterns", "title": "Chart Patterns", "durationMin": 9 },
+        { "id": "options-basics", "title": "Options Basics — Calls & Puts", "durationMin": 8 },
+        { "id": "options-greeks", "title": "Option Payoffs & The Greeks", "durationMin": 9 },
+        { "id": "futures-derivatives", "title": "Futures, Leverage & Derivatives", "durationMin": 8 },
+        { "id": "diversification", "title": "Portfolio Theory & Diversification", "durationMin": 9 },
+        { "id": "macro-forces", "title": "Macro Forces & Interest Rates", "durationMin": 8 },
+        { "id": "trading-psychology", "title": "Trading Psychology & Behavioral Finance", "durationMin": 7 }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "what-is-money",
+      "moduleId": "foundations",
+      "title": "What Is Money?",
+      "summary": "Before any investing, understand the tool everything is priced in — what money really is, why it has value, and why holding only cash is itself a decision.",
+      "level": "beginner",
+      "durationMin": 6,
+      "icon": "pi pi-wallet",
+      "quizId": "quiz-money",
+      "blocks": [
+        { "type": "text", "text": "**Money** is a shared agreement. A banknote is just paper — it has value only because everyone trusts that others will accept it in exchange for real goods and services. That trust is the entire foundation of finance." },
+        { "type": "heading", "text": "The three jobs of money", "level": 3 },
+        {
+          "type": "keypoints",
+          "items": [
+            "Medium of exchange — everyone accepts it, so you avoid bartering chickens for haircuts.",
+            "Unit of account — it gives everything a comparable price tag (a coffee, a car, a company).",
+            "Store of value — it should hold its worth over time… though, as we'll see, it slowly leaks value."
+          ]
+        },
+        { "type": "heading", "text": "Fiat money", "level": 3 },
+        { "type": "text", "text": "Modern money is **fiat** — it isn't backed by gold or any physical commodity. Its value comes from government decree and collective trust. Central banks can create more of it, which is a key reason prices tend to drift up over time." },
+        { "type": "callout", "calloutKind": "note", "text": "Most money today isn't even printed — it's digital entries in bank databases. Only a small fraction exists as physical cash." },
+        { "type": "heading", "text": "Why this matters for investing", "level": 3 },
+        { "type": "text", "text": "Here's the uncomfortable truth: cash is a *poor* long-term store of value. Leaving money idle isn't 'playing it safe' — it's a choice to let inflation slowly shrink it. Investing is how you move from holding money to owning **assets** that can grow faster than money loses value." },
+        {
+          "type": "table",
+          "caption": "Two ways to hold your wealth",
+          "table": {
+            "headers": ["", "Cash", "Productive assets (stocks, etc.)"],
+            "rows": [
+              ["Grows over time?", "No — it sits still", "Can grow with the economy"],
+              ["Beats inflation?", "Usually no", "Historically yes, over the long run"],
+              ["Risk", "Feels safe, quietly erodes", "Swings short-term, builds long-term"],
+              ["Best for", "Spending soon / emergencies", "Long-term wealth"]
+            ]
+          }
+        },
+        { "type": "callout", "calloutKind": "tip", "text": "Cash feels safe, but doing nothing is still a decision — and inflation quietly taxes it every single year." }
+      ]
+    },
+    {
+      "id": "inflation",
+      "moduleId": "foundations",
+      "title": "Inflation & Purchasing Power",
+      "summary": "Why the same $100 buys less every year — and the crucial difference between the return you see (nominal) and the return you actually keep (real).",
+      "level": "beginner",
+      "durationMin": 7,
+      "icon": "pi pi-arrow-down-right",
+      "quizId": "quiz-inflation",
+      "blocks": [
+        { "type": "text", "text": "**Inflation** is the gradual rise in the general level of prices. When prices go up, each unit of money buys a little less — your **purchasing power** falls. A modest 3% inflation sounds harmless, but it compounds relentlessly." },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Purchasing power of $100 at 3% inflation",
+            "labels": ["Year 0", "Year 5", "Year 10", "Year 15", "Year 20", "Year 25"],
+            "series": [{ "name": "What $100 still buys", "data": [100, 86, 74, 64, 55, 48], "color": "#dc2626" }]
+          },
+          "caption": "After 25 years, your $100 buys what about $48 buys today — almost half, gone."
+        },
+        { "type": "heading", "text": "Nominal vs. real return", "level": 3 },
+        { "type": "text", "text": "This is the single most important idea in the lesson. Your **nominal** return is the headline number. Your **real** return is what's left after inflation — and only the real return grows your actual buying power." },
+        {
+          "type": "formula",
+          "formula": {
+            "expression": "Real Return ≈ Nominal Return − Inflation",
+            "where": ["Nominal = the % your account statement shows", "Real = the % your purchasing power actually grew"]
+          }
+        },
+        {
+          "type": "table",
+          "caption": "Same 'gain', very different reality",
+          "table": {
+            "headers": ["Where your money sits", "Nominal", "Inflation", "Real return"],
+            "rows": [
+              ["Cash under the mattress", "0%", "3%", "−3% (you lose)"],
+              ["Savings account", "2%", "3%", "−1% (still losing)"],
+              ["Diversified investments", "8%", "3%", "+5% (you grow)"]
+            ]
+          }
+        },
+        { "type": "callout", "calloutKind": "warning", "text": "At 3% inflation, cash loses about half its value in roughly 24 years. 'Safe' money isn't safe from inflation." },
+        {
+          "type": "keypoints",
+          "items": [
+            "Inflation silently erodes idle cash every year.",
+            "Always think in real (after-inflation) terms, not nominal headline numbers.",
+            "To build wealth, your investments must out-earn inflation."
+          ]
+        },
+        { "type": "callout", "calloutKind": "tip", "text": "This is the whole reason people invest: not to get rich quick, but to stay ahead of inflation over decades." }
+      ]
+    },
+    {
+      "id": "time-value-of-money",
+      "moduleId": "foundations",
+      "title": "The Time Value of Money",
+      "summary": "A dollar today is worth more than a dollar tomorrow. Master present value, future value, compounding, and the quick Rule of 72.",
+      "level": "beginner",
+      "durationMin": 8,
+      "icon": "pi pi-clock",
+      "quizId": "quiz-tvm",
+      "blocks": [
+        { "type": "text", "text": "The **time value of money (TVM)** is the idea that a dollar in your hand today is worth more than a dollar a year from now — because today's dollar can be invested and start earning immediately." },
+        { "type": "diagram", "diagram": "time-value", "caption": "$1,000 today grows as it compounds at 8% a year." },
+        { "type": "heading", "text": "Future value — growing money forward", "level": 3 },
+        {
+          "type": "formula",
+          "formula": {
+            "expression": "FV = PV × (1 + r)ⁿ",
+            "where": ["PV = present value (today's amount)", "r = return per period", "n = number of periods"]
+          }
+        },
+        { "type": "heading", "text": "Present value — discounting money back", "level": 3 },
+        { "type": "text", "text": "Run it in reverse to ask 'what is a future amount worth today?' This is how investors decide what any future payoff is worth right now." },
+        {
+          "type": "formula",
+          "formula": { "expression": "PV = FV ÷ (1 + r)ⁿ", "where": ["Future money is 'discounted' back to today's value"] }
+        },
+        { "type": "heading", "text": "Compounding — the snowball", "level": 3 },
+        { "type": "text", "text": "Compounding means earning returns **on your past returns**. It starts slow, then accelerates dramatically — which is why starting early beats investing more, later." },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "$1,000 compounding at 8% vs. cash",
+            "labels": ["Y0", "Y5", "Y10", "Y15", "Y20", "Y25", "Y30"],
+            "series": [
+              { "name": "Invested (8%)", "data": [1000, 1469, 2159, 3172, 4661, 6848, 10063], "color": "#16a34a" },
+              { "name": "Cash (0%)", "data": [1000, 1000, 1000, 1000, 1000, 1000, 1000], "color": "#94a3b8" }
+            ]
+          },
+          "caption": "Same $1,000 — one compounds for 30 years, one sits still."
+        },
+        { "type": "heading", "text": "The Rule of 72", "level": 3 },
+        {
+          "type": "formula",
+          "formula": { "expression": "Years to double ≈ 72 ÷ rate(%)", "where": ["A fast mental shortcut for how long money takes to double"] }
+        },
+        { "type": "callout", "calloutKind": "example", "text": "At 8% a year, your money doubles in about 72 ÷ 8 = 9 years. At 6%, it takes about 12 years." },
+        {
+          "type": "keypoints",
+          "items": [
+            "Money today is worth more than the same money later.",
+            "Future value grows by (1 + r)ⁿ; present value discounts it back.",
+            "Compounding rewards time more than size — start early.",
+            "Use the Rule of 72 for quick doubling estimates."
+          ]
+        },
+        { "type": "callout", "calloutKind": "tip", "text": "Try these numbers yourself on the Calculators page — the compound-growth tool plots exactly this curve." }
+      ]
+    },
+    {
+      "id": "what-is-a-stock",
+      "moduleId": "foundations",
+      "title": "What Is a Stock?",
+      "summary": "A share is a tiny slice of ownership in a real business. Here's what that means and why companies sell them.",
+      "level": "beginner",
+      "durationMin": 5,
+      "icon": "pi pi-building",
+      "quizId": "quiz-basics",
+      "blocks": [
+        { "type": "text", "text": "A **stock** (also called a **share**) is a unit of ownership in a company. Buy one share of a business and you literally own a tiny slice of it — its factories, its brand, and a claim on its future profits." },
+        { "type": "callout", "calloutKind": "example", "text": "If a company is divided into 1,000,000 shares and you own 1,000 of them, you own 0.1% of the entire company." },
+        { "type": "heading", "text": "Why do companies sell shares?", "level": 3 },
+        { "type": "text", "text": "Companies need money to grow — to build products, hire people, expand. Instead of only borrowing, they can sell ownership to the public and raise cash that never has to be repaid. In exchange, shareholders get a piece of the upside." },
+        {
+          "type": "table",
+          "caption": "Two ways a company can raise money",
+          "table": {
+            "headers": ["", "Debt (loan / bond)", "Equity (shares)"],
+            "rows": [
+              ["You give", "A loan", "Ownership"],
+              ["You get back", "Fixed interest", "A share of profits + price gains"],
+              ["Risk to investor", "Lower", "Higher"],
+              ["Company must repay?", "Yes", "No"]
+            ]
+          }
+        },
+        { "type": "heading", "text": "How do you make money from a stock?", "level": 3 },
+        {
+          "type": "keypoints",
+          "items": [
+            "Capital gains — the share price rises and you sell for more than you paid.",
+            "Dividends — the company shares its profits with you, usually as quarterly cash.",
+            "Compounding — reinvesting gains and dividends so your money earns money over time."
+          ]
+        },
+        { "type": "callout", "calloutKind": "warning", "text": "Share prices go down as well as up. Owning equity means sharing the company's risk, not just its rewards." }
+      ]
+    },
+    {
+      "id": "how-market-works",
+      "moduleId": "foundations",
+      "title": "How the Stock Market Works",
+      "summary": "Follow an order from your phone all the way to the exchange, and learn the difference between primary and secondary markets.",
+      "level": "beginner",
+      "durationMin": 6,
+      "icon": "pi pi-sitemap",
+      "blocks": [
+        { "type": "text", "text": "The **stock market** is simply a network of buyers and sellers. You almost never trade directly with another person — your order flows through a chain of participants in a fraction of a second." },
+        { "type": "diagram", "diagram": "market-structure", "caption": "The journey of an order from you to the exchange." },
+        { "type": "heading", "text": "Primary vs. secondary market", "level": 3 },
+        { "type": "text", "text": "In the **primary market**, a company sells brand-new shares directly to investors — this is the **IPO** (Initial Public Offering). After that, those shares trade between investors in the **secondary market**, which is what we mean day-to-day when we say 'the stock market'." },
+        {
+          "type": "keypoints",
+          "items": [
+            "Broker — the app or firm that places your order (and holds your shares).",
+            "Exchange — the regulated venue (NYSE, NASDAQ, NSE) that matches buyers and sellers.",
+            "Market maker — a firm that always quotes a buy and sell price so trades happen smoothly.",
+            "Index — a basket of stocks (like a Tech 100) that tracks the market's overall mood."
+          ]
+        },
+        { "type": "callout", "calloutKind": "tip", "text": "When the news says 'the market is up,' they usually mean a major index rose — not literally every stock." }
+      ]
+    },
+    {
+      "id": "market-indices",
+      "moduleId": "foundations",
+      "title": "Market Indices Explained",
+      "summary": "What an index actually is, how it's weighted, and why 'the market was up today' almost always means an index rose.",
+      "level": "beginner",
+      "durationMin": 7,
+      "icon": "pi pi-chart-bar",
+      "quizId": "quiz-indices",
+      "blocks": [
+        { "type": "text", "text": "A **market index** bundles many stocks into a single number so you can track the whole market — or a slice of it — at a glance. When headlines say 'stocks rose 1%,' they mean an index rose." },
+        { "type": "diagram", "diagram": "index-basket", "caption": "Many individual stocks roll up into one index value." },
+        { "type": "heading", "text": "How an index is weighted", "level": 3 },
+        { "type": "text", "text": "Not every stock counts equally. **Weighting** decides how much each company moves the index." },
+        {
+          "type": "table",
+          "caption": "Three ways indices are built",
+          "table": {
+            "headers": ["Method", "Bigger weight goes to…", "Used by"],
+            "rows": [
+              ["Market-cap weighted", "Larger companies", "Most major indices"],
+              ["Price weighted", "Higher-priced shares", "A few older indices"],
+              ["Equal weighted", "Every stock equally", "Some specialty funds"]
+            ]
+          }
+        },
+        { "type": "text", "text": "Most well-known indices are **market-cap weighted**, so the largest companies have the biggest influence — one giant having a bad day can drag the whole index down." },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "A sample index level over time",
+            "labels": ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9", "T10"],
+            "series": [{ "name": "Global Market Index", "data": [4710, 4725, 4702, 4740, 4768, 4755, 4789, 4774, 4798, 4812] }]
+          }
+        },
+        { "type": "heading", "text": "Why indices matter to you", "level": 3 },
+        {
+          "type": "keypoints",
+          "items": [
+            "Benchmark — they're the scoreboard your own returns are measured against.",
+            "Index funds & ETFs — you can buy a fund that tracks an entire index in one click.",
+            "Market mood — they summarise sentiment across thousands of trades instantly."
+          ]
+        },
+        { "type": "callout", "calloutKind": "note", "text": "You can't buy an index directly — but index funds and ETFs let you own a tiny slice of every stock in it, cheaply and automatically." },
+        { "type": "callout", "calloutKind": "tip", "text": "For most beginners, a low-cost broad index fund is the simplest way to 'own the market' without picking individual stocks." }
+      ]
+    },
+    {
+      "id": "bull-bear-markets",
+      "moduleId": "foundations",
+      "title": "Bull vs Bear Markets",
+      "summary": "Markets move in cycles of optimism and fear. Learn to recognise bull and bear phases — and the emotions that quietly drive them.",
+      "level": "beginner",
+      "durationMin": 6,
+      "icon": "pi pi-sync",
+      "quizId": "quiz-bullbear",
+      "blocks": [
+        { "type": "text", "text": "A **bull market** is a sustained stretch of rising prices and optimism. A **bear market** is a sustained fall — commonly defined as a drop of 20% or more from recent highs. The names come from how each animal attacks: a bull thrusts its horns *up*, a bear swipes its paws *down*." },
+        { "type": "diagram", "diagram": "bull-bear-cycle", "caption": "The market cycle and the emotions that ride along with it." },
+        {
+          "type": "table",
+          "caption": "Bull vs Bear at a glance",
+          "table": {
+            "headers": ["", "Bull market 🐂", "Bear market 🐻"],
+            "rows": [
+              ["Direction", "Rising", "Falling"],
+              ["Sentiment", "Optimism, greed", "Pessimism, fear"],
+              ["Typical length", "Usually longer", "Usually shorter, sharper"],
+              ["Crowd behaviour", "Buying, FOMO", "Selling, panic"]
+            ]
+          }
+        },
+        { "type": "heading", "text": "The emotional cycle", "level": 3 },
+        { "type": "text", "text": "Prices are driven by people, and people swing between greed and fear. The same loop repeats every cycle:" },
+        {
+          "type": "keypoints",
+          "items": [
+            "Optimism → Excitement → Euphoria (the top — maximum risk, but it feels safest).",
+            "Anxiety → Denial → Fear → Capitulation (the bottom — maximum opportunity, but it feels worst).",
+            "Hope → Relief → and back to optimism as the next bull begins."
+          ]
+        },
+        { "type": "callout", "calloutKind": "warning", "text": "Bull markets are born on pessimism and die on euphoria. When everyone is certain it only goes up, risk is highest." },
+        { "type": "callout", "calloutKind": "tip", "text": "You can't reliably time tops and bottoms. For most investors, time *in* the market beats timing the market." },
+        {
+          "type": "keypoints",
+          "items": [
+            "Bull = sustained up; Bear = sustained down (20%+).",
+            "Both are normal, recurring parts of investing.",
+            "Emotions peak exactly when they're most dangerous — have a plan in advance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bid-ask-orderbook",
+      "moduleId": "foundations",
+      "title": "Bid, Ask & the Order Book",
+      "summary": "Every price you see is really two prices. Learn what bid, ask and spread mean — and what the order book reveals.",
+      "level": "beginner",
+      "durationMin": 6,
+      "icon": "pi pi-arrows-h",
+      "blocks": [
+        { "type": "text", "text": "There isn't one single 'price' for a stock at any instant — there are two. The **bid** is the highest price a buyer will pay. The **ask** (or offer) is the lowest price a seller will accept. The gap between them is the **spread**." },
+        { "type": "diagram", "diagram": "order-book", "caption": "Buyers (bids) below, sellers (asks) above, spread in the middle." },
+        {
+          "type": "formula",
+          "formula": {
+            "expression": "Spread = Ask − Bid",
+            "where": [
+              "Ask = lowest price a seller accepts",
+              "Bid = highest price a buyer offers",
+              "A tighter spread = more liquid, cheaper to trade"
+            ]
+          }
+        },
+        { "type": "callout", "calloutKind": "note", "text": "A trade happens only when a buyer and seller agree on a price — when a bid meets an ask." },
+        {
+          "type": "keypoints",
+          "items": [
+            "Tight spread (e.g. $0.01) → highly liquid, lots of activity.",
+            "Wide spread (e.g. $0.50) → fewer participants, costlier to enter and exit.",
+            "The order book shows the queue of buy and sell orders waiting at each price."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-a-quote",
+      "moduleId": "foundations",
+      "title": "Reading a Quote — OHLC & Volume",
+      "summary": "The flagship lesson: decode candlesticks, OHLC, and volume so any price chart instantly makes sense.",
+      "level": "beginner",
+      "durationMin": 9,
+      "icon": "pi pi-chart-line",
+      "quizId": "quiz-ohlc",
+      "blocks": [
+        { "type": "text", "text": "Every period on a chart (a day, an hour, a minute) is summed up by four prices: **Open, High, Low, Close** — together called **OHLC**. A **candlestick** packs all four into one elegant symbol." },
+        { "type": "diagram", "diagram": "candlestick-anatomy", "caption": "Anatomy of bullish (green) and bearish (red) candles." },
+        {
+          "type": "keypoints",
+          "items": [
+            "Open — the first traded price of the period.",
+            "High — the highest price reached (tip of the upper wick).",
+            "Low — the lowest price reached (tip of the lower wick).",
+            "Close — the final price (the most important one)."
+          ]
+        },
+        { "type": "callout", "calloutKind": "tip", "text": "Green candle = closed higher than it opened (buyers won). Red candle = closed lower (sellers won). The body length shows how decisive the move was." },
+        { "type": "heading", "text": "Reading a real candlestick chart", "level": 3 },
+        {
+          "type": "candlestick",
+          "caption": "10 days of LUMR. Hover a candle to see its exact OHLC.",
+          "candles": [
+            { "t": "D1", "o": 172, "h": 176, "l": 171, "c": 175, "v": 12 },
+            { "t": "D2", "o": 175, "h": 177, "l": 173, "c": 174, "v": 9 },
+            { "t": "D3", "o": 174, "h": 179, "l": 174, "c": 178, "v": 15 },
+            { "t": "D4", "o": 178, "h": 178, "l": 174, "c": 176, "v": 8 },
+            { "t": "D5", "o": 176, "h": 181, "l": 176, "c": 180, "v": 17 },
+            { "t": "D6", "o": 180, "h": 181, "l": 177, "c": 179, "v": 7 },
+            { "t": "D7", "o": 179, "h": 184, "l": 179, "c": 183, "v": 19 },
+            { "t": "D8", "o": 183, "h": 184, "l": 180, "c": 181, "v": 10 },
+            { "t": "D9", "o": 181, "h": 183, "l": 178, "c": 179, "v": 11 },
+            { "t": "D10", "o": 179, "h": 184, "l": 179, "c": 182, "v": 18 }
+          ]
+        },
+        { "type": "heading", "text": "The same data as a line chart", "level": 3 },
+        { "type": "text", "text": "A **line chart** just connects the closing prices. It's cleaner for spotting the overall trend, but it throws away the high, low and open." },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "LUMR — closing price",
+            "labels": ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8", "D9", "D10"],
+            "series": [{ "name": "Close", "data": [175, 174, 178, 176, 180, 179, 183, 181, 179, 182] }]
+          }
+        },
+        { "type": "heading", "text": "Volume — the fuel behind the move", "level": 3 },
+        { "type": "text", "text": "**Volume** is how many shares changed hands. A price move on high volume reflects strong conviction; the same move on thin volume is far less trustworthy. Notice the big green days (D7, D10) had the highest volume." },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "volume",
+            "title": "LUMR — daily volume (millions)",
+            "labels": ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8", "D9", "D10"],
+            "series": [{ "name": "Volume", "data": [12, 9, 15, 8, 17, 7, 19, 10, 11, 18], "color": "#6366f1" }]
+          }
+        },
+        {
+          "type": "formula",
+          "formula": {
+            "expression": "Day's Change % = (Close − Previous Close) ÷ Previous Close × 100",
+            "where": ["A quote's % change is almost always vs. yesterday's close, not today's open."]
+          }
+        },
+        { "type": "callout", "calloutKind": "warning", "text": "Don't read one candle in isolation. Context — the trend, the volume, the levels around it — is everything." }
+      ]
+    },
+    {
+      "id": "order-types",
+      "moduleId": "foundations",
+      "title": "Order Types — Market, Limit & Stop",
+      "summary": "Control how and when your trade executes with the three orders every investor must know.",
+      "level": "beginner",
+      "durationMin": 7,
+      "icon": "pi pi-sliders-h",
+      "blocks": [
+        { "type": "text", "text": "An **order** is your instruction to the market. Choosing the right type decides whether you prioritise *speed* or *price control*." },
+        {
+          "type": "table",
+          "caption": "The core order types",
+          "table": {
+            "headers": ["Order", "What it does", "You control", "Risk"],
+            "rows": [
+              ["Market", "Buys/sells right now at the best available price", "Speed", "Price can slip"],
+              ["Limit", "Executes only at your price or better", "Price", "May never fill"],
+              ["Stop-Loss", "Triggers a sell once price falls to a level", "Downside", "Can trigger on a dip"],
+              ["Stop-Limit", "Stop + a price floor for the resulting order", "Both", "May not fill in fast drops"]
+            ]
+          }
+        },
+        { "type": "callout", "calloutKind": "example", "text": "You own LUMR at $182 and want to cap losses. A stop-loss at $170 will automatically sell if price drops there — protecting you while you sleep." },
+        {
+          "type": "keypoints",
+          "items": [
+            "Use market orders for liquid stocks when you just need to get in or out.",
+            "Use limit orders to avoid overpaying in fast or thin markets.",
+            "Always pair a position with a stop-loss — decide your exit before you enter."
+          ]
+        },
+        { "type": "callout", "calloutKind": "tip", "text": "Plan the trade, then trade the plan. Set your stop and target before emotions get involved." }
+      ]
+    },
+    {
+      "id": "earnings-report",
+      "moduleId": "analysis",
+      "title": "How to Read a Company's Earnings Report",
+      "summary": "Every quarter, listed companies report how they did. Learn what's inside an earnings report — and the four things that actually move the stock.",
+      "level": "intermediate",
+      "durationMin": 8,
+      "icon": "pi pi-file",
+      "quizId": "quiz-earnings-report",
+      "blocks": [
+        { "type": "text", "text": "Public companies must report their results on a schedule — four times a year (**quarterly**, Q1–Q4) plus a fuller **annual report**. When many report in a short window, it's called **earnings season**." },
+        { "type": "heading", "text": "What's inside the report", "level": 3 },
+        {
+          "type": "keypoints",
+          "items": [
+            "Press release — the headline numbers (revenue, profit, EPS).",
+            "The three financial statements — income statement, balance sheet, cash flow.",
+            "Management commentary (MD&A) — the story behind the numbers.",
+            "Guidance — management's forecast for upcoming quarters.",
+            "Earnings call — a live Q&A where analysts grill management."
+          ]
+        },
+        { "type": "heading", "text": "The four things the market reacts to", "level": 3 },
+        {
+          "type": "table",
+          "caption": "What actually moves the stock on results day",
+          "table": {
+            "headers": ["Signal", "Question it answers", "Why it matters"],
+            "rows": [
+              ["Revenue", "Are sales growing?", "Shows demand and scale"],
+              ["EPS", "How much profit per share?", "The bottom-line headline"],
+              ["Guidance", "What's the outlook?", "Markets pay for the future, not the past"],
+              ["Beat / Miss", "Better or worse than analysts expected?", "Price moves on expectations vs reality"]
+            ]
+          }
+        },
+        { "type": "callout", "calloutKind": "warning", "text": "A stock can FALL on great-looking results — if they missed analyst estimates or guided lower. The market trades on expectations, not absolutes." },
+        { "type": "heading", "text": "The three financial statements", "level": 3 },
+        {
+          "type": "keypoints",
+          "items": [
+            "Income statement — did the company make a profit over the period?",
+            "Balance sheet — what does it own and owe right now?",
+            "Cash flow statement — how much real cash actually moved?"
+          ]
+        },
+        { "type": "text", "text": "The next two lessons dissect each statement line by line." },
+        { "type": "heading", "text": "Comparing periods: YoY vs QoQ", "level": 3 },
+        { "type": "text", "text": "Results are usually compared **Year-over-Year (YoY)** — this quarter vs the same quarter last year — to cancel out seasonality. **Quarter-over-Quarter (QoQ)** compares to the previous quarter." },
+        {
+          "type": "formula",
+          "formula": {
+            "expression": "YoY Growth % = (This period − Same period last year) ÷ Same period last year × 100",
+            "where": ["Strips out seasonal swings (e.g. holiday-heavy quarters)"]
+          }
+        },
+        { "type": "callout", "calloutKind": "tip", "text": "Read past the headline. Revenue can rise while profit falls — always open the actual statements." }
+      ]
+    },
+    {
+      "id": "income-statement",
+      "moduleId": "analysis",
+      "title": "The Income Statement, Line by Line",
+      "summary": "Follow a company's money from total sales at the top down to profit-per-share at the bottom — and learn every term along the way.",
+      "level": "intermediate",
+      "durationMin": 9,
+      "icon": "pi pi-receipt",
+      "quizId": "quiz-income-statement",
+      "blocks": [
+        { "type": "text", "text": "The **income statement** (also called the **P&L** — profit & loss) shows whether a company made money over a period. It starts with all sales at the top and subtracts costs, step by step, until you reach the profit at the bottom." },
+        { "type": "diagram", "diagram": "income-statement-waterfall", "caption": "Revenue narrows step by step down to Net Income, then divides into EPS." },
+        { "type": "heading", "text": "Every line, explained", "level": 3 },
+        {
+          "type": "table",
+          "caption": "Reading the statement from top to bottom",
+          "table": {
+            "headers": ["Term", "What it means"],
+            "rows": [
+              ["Revenue (top line)", "All money from sales, before any costs"],
+              ["Cost of Goods Sold (COGS)", "Direct cost of producing what was sold"],
+              ["Gross Profit", "Revenue − COGS"],
+              ["Operating Expenses (OpEx)", "Running costs: SG&A, R&D, marketing"],
+              ["Operating Income (EBIT)", "Profit from core operations"],
+              ["EBITDA", "Operating profit before depreciation & amortization"],
+              ["Interest & Tax", "Cost of debt and taxes owed"],
+              ["Net Income (bottom line)", "The final profit left for shareholders"],
+              ["EPS", "Net income ÷ shares outstanding"]
+            ]
+          }
+        },
+        { "type": "heading", "text": "Margins — profitability at each level", "level": 3 },
+        { "type": "text", "text": "A **margin** is profit as a percentage of revenue. It tells you how much of each sales dollar the company keeps — a measure of efficiency you can compare across companies of any size." },
+        {
+          "type": "formula",
+          "formula": {
+            "expression": "Margin % = Profit at that level ÷ Revenue × 100",
+            "where": ["Gross margin = gross profit ÷ revenue", "Operating margin = EBIT ÷ revenue", "Net margin = net income ÷ revenue"]
+          }
+        },
+        { "type": "callout", "calloutKind": "example", "text": "Using the diagram: Revenue $1,000 and Net income $100 → a 10% net margin. Gross profit $400 → a 40% gross margin." },
+        { "type": "heading", "text": "Basic vs diluted EPS", "level": 3 },
+        { "type": "text", "text": "**Basic EPS** uses today's share count. **Diluted EPS** also counts shares that *could* be created (employee options, convertible bonds) — so it's lower and more conservative. Analysts usually quote diluted EPS." },
+        {
+          "type": "keypoints",
+          "items": [
+            "Revenue = scale (how big), margins = efficiency (how well).",
+            "EBIT/EBITDA isolate the core business before financing & accounting effects.",
+            "Net income is what's left; EPS puts it on a per-share basis.",
+            "Always compare margins within the same industry."
+          ]
+        },
+        { "type": "callout", "calloutKind": "warning", "text": "Revenue growth with shrinking margins can mean a company is 'buying' growth unprofitably. Growth and profitability are not the same thing." }
+      ]
+    },
+    {
+      "id": "balance-sheet-cashflow",
+      "moduleId": "analysis",
+      "title": "Balance Sheet & Cash Flow",
+      "summary": "The income statement isn't the whole story. The balance sheet shows what a company owns and owes; the cash flow statement shows the real cash.",
+      "level": "intermediate",
+      "durationMin": 9,
+      "icon": "pi pi-database",
+      "quizId": "quiz-balance-cashflow",
+      "blocks": [
+        { "type": "heading", "text": "The balance sheet", "level": 3 },
+        { "type": "text", "text": "The **balance sheet** is a snapshot — at a single moment — of everything a company owns and owes. Its golden rule: the two sides always balance." },
+        { "type": "diagram", "diagram": "balance-sheet", "caption": "The accounting equation, drawn to scale." },
+        {
+          "type": "formula",
+          "formula": {
+            "expression": "Assets = Liabilities + Shareholders' Equity",
+            "where": ["Assets = what it owns", "Liabilities = what it owes", "Equity = what's left for owners (a.k.a. book value)"]
+          }
+        },
+        {
+          "type": "table",
+          "caption": "The three building blocks",
+          "table": {
+            "headers": ["Block", "Examples"],
+            "rows": [
+              ["Assets", "Cash, inventory, equipment, buildings, receivables"],
+              ["Liabilities", "Loans/debt, bills to pay (payables), wages owed"],
+              ["Equity", "Money raised from owners + retained profits"]
+            ]
+          }
+        },
+        {
+          "type": "keypoints",
+          "items": [
+            "Current = due within a year; non-current = longer term.",
+            "Working capital = current assets − current liabilities (short-term breathing room).",
+            "Book value = shareholders' equity (the company's net worth on paper)."
+          ]
+        },
+        { "type": "heading", "text": "The cash flow statement", "level": 3 },
+        { "type": "text", "text": "Profit is an opinion; cash is a fact. A company can look profitable yet run out of cash. The **cash flow statement** tracks the actual money moving in and out, in three buckets." },
+        {
+          "type": "table",
+          "caption": "Where the cash comes from and goes",
+          "table": {
+            "headers": ["Section", "What it captures"],
+            "rows": [
+              ["Operating", "Cash from actually running the business"],
+              ["Investing", "Buying/selling assets, including CapEx"],
+              ["Financing", "Raising/repaying debt, dividends, buybacks"]
+            ]
+          }
+        },
+        {
+          "type": "formula",
+          "formula": {
+            "expression": "Free Cash Flow (FCF) = Operating Cash Flow − Capital Expenditures (CapEx)",
+            "where": ["The cash left over after keeping the business running", "What can fund dividends, buybacks or debt repayment"]
+          }
+        },
+        { "type": "callout", "calloutKind": "tip", "text": "Free cash flow is one of the most trusted health signals — it's much harder to massage than reported earnings." },
+        { "type": "callout", "calloutKind": "warning", "text": "If profits keep rising but operating cash flow doesn't follow, dig deeper — it can be a red flag." },
+        {
+          "type": "keypoints",
+          "items": [
+            "Income statement = profit; balance sheet = position; cash flow = real cash.",
+            "Strong, growing free cash flow funds dividends, buybacks and resilience.",
+            "Read all three together — no single statement tells the whole story."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fundamental-analysis",
+      "moduleId": "analysis",
+      "title": "Fundamental Analysis & Key Ratios",
+      "summary": "Decide what a company is worth using its financial statements and a handful of powerful ratios.",
+      "level": "intermediate",
+      "durationMin": 8,
+      "icon": "pi pi-calculator",
+      "blocks": [
+        { "type": "text", "text": "**Fundamental analysis** asks: *is this a good business at a fair price?* It looks at the company's earnings, debt and growth — not the wiggles of the chart." },
+        {
+          "type": "table",
+          "caption": "Ratios every investor should know",
+          "table": {
+            "headers": ["Ratio", "Formula", "Tells you"],
+            "rows": [
+              ["P/E", "Price ÷ EPS", "How expensive vs. earnings"],
+              ["EPS", "Net profit ÷ shares", "Profit per share"],
+              ["P/B", "Price ÷ book value", "Price vs. net assets"],
+              ["ROE", "Net income ÷ equity", "How well it uses shareholders' money"],
+              ["Div. Yield", "Dividend ÷ price", "Cash return %"]
+            ]
+          }
+        },
+        { "type": "text", "text": "A lower P/E *can* mean a bargain — or a struggling company. Always compare within the same sector." },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "P/E comparison across sample stocks",
+            "labels": ["LUMR", "NVTX", "HELX", "ORBT", "VERA", "ZENT"],
+            "series": [{ "name": "P/E", "data": [28.4, 41.2, 22.7, 11.3, 13.6, 19.8], "color": "#f59e0b" }]
+          }
+        },
+        { "type": "callout", "calloutKind": "note", "text": "Ratios are clues, not verdicts. The story behind the numbers — growth, moat, management — is what really matters." }
+      ]
+    },
+    {
+      "id": "candlestick-trends",
+      "moduleId": "analysis",
+      "title": "Candlestick Charts & Trends",
+      "summary": "Read the market's emotion candle-by-candle and identify whether price is trending up, down or sideways.",
+      "level": "intermediate",
+      "durationMin": 7,
+      "icon": "pi pi-chart-line",
+      "blocks": [
+        { "type": "text", "text": "A **trend** is the market's general direction. Higher highs and higher lows = uptrend. Lower highs and lower lows = downtrend. Flat = range." },
+        {
+          "type": "candlestick",
+          "caption": "An uptrend: notice each pullback stays above the previous low.",
+          "candles": [
+            { "t": "1", "o": 100, "h": 104, "l": 99, "c": 103 },
+            { "t": "2", "o": 103, "h": 106, "l": 102, "c": 105 },
+            { "t": "3", "o": 105, "h": 107, "l": 103, "c": 104 },
+            { "t": "4", "o": 104, "h": 109, "l": 104, "c": 108 },
+            { "t": "5", "o": 108, "h": 111, "l": 107, "c": 110 },
+            { "t": "6", "o": 110, "h": 112, "l": 108, "c": 109 },
+            { "t": "7", "o": 109, "h": 114, "l": 109, "c": 113 },
+            { "t": "8", "o": 113, "h": 116, "l": 112, "c": 115 }
+          ]
+        },
+        { "type": "callout", "calloutKind": "tip", "text": "The trend is your friend. Trading with the trend puts probability on your side." }
+      ]
+    },
+    {
+      "id": "moving-averages",
+      "moduleId": "analysis",
+      "title": "Moving Averages",
+      "summary": "Smooth out the noise and spot trend changes with the most popular indicator in the world.",
+      "level": "intermediate",
+      "durationMin": 7,
+      "icon": "pi pi-wave-pulse",
+      "blocks": [
+        { "type": "text", "text": "A **moving average (MA)** is the average closing price over the last *n* periods, recalculated each period. It smooths jagged price into a flowing line that reveals the trend." },
+        {
+          "type": "formula",
+          "formula": {
+            "expression": "SMA(n) = (P₁ + P₂ + … + Pₙ) ÷ n",
+            "where": ["n = number of periods (e.g. 20, 50, 200)", "EMA weights recent prices more heavily than older ones"]
+          }
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Price vs. a smoothing moving average",
+            "labels": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"],
+            "series": [
+              { "name": "Price", "data": [100, 104, 101, 108, 106, 112, 109, 115, 113, 118], "color": "#94a3b8" },
+              { "name": "MA(3)", "data": [100, 102, 102, 104, 105, 109, 109, 112, 112, 115], "color": "#10b981" }
+            ]
+          }
+        },
+        { "type": "callout", "calloutKind": "note", "text": "A 'golden cross' (short MA crossing above long MA) is seen as bullish; a 'death cross' (the opposite) as bearish." }
+      ]
+    },
+    {
+      "id": "risk-reward",
+      "moduleId": "analysis",
+      "title": "Risk & Reward Basics",
+      "summary": "The single habit that separates investors who last from those who blow up: managing risk first.",
+      "level": "intermediate",
+      "durationMin": 6,
+      "icon": "pi pi-shield",
+      "blocks": [
+        { "type": "text", "text": "Before chasing returns, the pros ask: *how much can I lose?* The **risk–reward ratio** compares your potential loss to your potential gain on a trade." },
+        {
+          "type": "formula",
+          "formula": {
+            "expression": "Risk : Reward = (Entry − Stop) : (Target − Entry)",
+            "where": ["A 1:3 ratio means risking $1 to make $3", "Aim for at least 1:2 on most setups"]
+          }
+        },
+        {
+          "type": "keypoints",
+          "items": [
+            "Never risk more than a small % of your capital on one trade (many use 1–2%).",
+            "Position size = (capital × risk %) ÷ (entry − stop).",
+            "A good ratio lets you be wrong often and still come out ahead."
+          ]
+        },
+        { "type": "callout", "calloutKind": "warning", "text": "A 50% loss needs a 100% gain just to break even. Protecting capital is rule #1." }
+      ]
+    },
+    {
+      "id": "indicators-rsi-macd",
+      "moduleId": "advanced",
+      "title": "Momentum Indicators — RSI & MACD",
+      "summary": "Add momentum to your toolkit: spot when a stock is overbought, oversold, or quietly shifting gear.",
+      "level": "advanced",
+      "durationMin": 9,
+      "icon": "pi pi-gauge",
+      "quizId": "quiz-indicators",
+      "blocks": [
+        { "type": "text", "text": "**Indicators** are formulas applied to price (and volume) to surface what the eye can miss. They fall into two broad families: **momentum** (how fast price is moving) and **trend** (which way it's heading). Two classics cover both: **RSI** and **MACD**." },
+        { "type": "heading", "text": "RSI — Relative Strength Index", "level": 3 },
+        { "type": "text", "text": "RSI measures the speed and size of recent moves on a scale of **0 to 100**. Above 70 a stock may be **overbought** (stretched, due a pullback); below 30 it may be **oversold** (beaten down, due a bounce)." },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "RSI oscillating between overbought (70) and oversold (30)",
+            "labels": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"],
+            "series": [{ "name": "RSI", "data": [45, 52, 63, 72, 68, 58, 41, 29, 36, 48], "color": "#ec4899" }]
+          },
+          "caption": "RSI poked above 70 (overbought) then dipped below 30 (oversold)."
+        },
+        { "type": "heading", "text": "MACD — Moving Average Convergence Divergence", "level": 3 },
+        { "type": "text", "text": "MACD tracks the relationship between two moving averages. When the **MACD line crosses above its signal line**, momentum is turning up (bullish); a cross below hints momentum is turning down (bearish). The gap between them is drawn as a **histogram**." },
+        {
+          "type": "keypoints",
+          "items": [
+            "RSI > 70 → overbought zone; RSI < 30 → oversold zone.",
+            "MACD line crossing above the signal line = bullish momentum shift.",
+            "A 'divergence' (price makes a new high but the indicator doesn't) often warns of a reversal.",
+            "Indicators confirm; they don't predict. Pair them with price and volume."
+          ]
+        },
+        { "type": "callout", "calloutKind": "warning", "text": "In a strong trend, RSI can stay overbought or oversold for a long time. An overbought reading is not, by itself, a sell signal — never trade on one indicator alone." },
+        { "type": "callout", "calloutKind": "tip", "text": "Use momentum indicators to time entries within a trend you've already identified — not to fight the trend." }
+      ]
+    },
+    {
+      "id": "bollinger-bands",
+      "moduleId": "advanced",
+      "title": "Bollinger Bands & Volatility",
+      "summary": "Bands that breathe with the market: measure volatility and spot when a stock is unusually stretched.",
+      "level": "advanced",
+      "durationMin": 8,
+      "icon": "pi pi-arrows-v",
+      "quizId": "quiz-bollinger",
+      "blocks": [
+        { "type": "text", "text": "**Volatility** is how much price swings around. **Bollinger Bands** wrap a moving average in two bands set a number of **standard deviations** away — so the bands widen when the market is wild and squeeze together when it's calm." },
+        {
+          "type": "formula",
+          "formula": {
+            "expression": "Upper / Lower Band = 20-period SMA ± (2 × standard deviation)",
+            "where": ["Middle band = the 20-period simple moving average", "±2σ captures ~95% of recent price action"]
+          }
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Price riding between its Bollinger Bands",
+            "labels": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"],
+            "series": [
+              { "name": "Upper band", "data": [108, 109, 110, 113, 116, 116, 118, 117, 120, 119], "color": "#94a3b8" },
+              { "name": "Price", "data": [100, 103, 101, 106, 110, 108, 112, 109, 114, 111], "color": "#b21e72" },
+              { "name": "Lower band", "data": [94, 95, 94, 97, 100, 100, 102, 101, 104, 103], "color": "#94a3b8" }
+            ]
+          },
+          "caption": "Touching the upper band = stretched high; the lower band = stretched low."
+        },
+        {
+          "type": "keypoints",
+          "items": [
+            "Wide bands = high volatility; narrow bands = low volatility.",
+            "A 'squeeze' (very tight bands) often precedes a big move — but not its direction.",
+            "Price tends to revert toward the middle band over time.",
+            "Touching a band is not an automatic buy/sell — in strong trends price can 'walk the band'."
+          ]
+        },
+        { "type": "callout", "calloutKind": "note", "text": "Standard deviation is just a measure of how spread out recent prices are. Bigger swings → bigger standard deviation → wider bands." },
+        { "type": "callout", "calloutKind": "tip", "text": "Combine Bollinger Bands (volatility) with RSI (momentum) — together they give a fuller picture than either alone." }
+      ]
+    },
+    {
+      "id": "chart-patterns",
+      "moduleId": "advanced",
+      "title": "Chart Patterns",
+      "summary": "Recurring shapes that hint at what price might do next — reversals like head-and-shoulders and double tops, and continuation patterns.",
+      "level": "advanced",
+      "durationMin": 9,
+      "icon": "pi pi-chart-line",
+      "quizId": "quiz-patterns",
+      "blocks": [
+        { "type": "text", "text": "**Chart patterns** are repeating shapes formed by price. They reflect the tug-of-war between buyers and sellers, and traders use them to anticipate the next move. They split into **reversal** patterns (the trend is about to flip) and **continuation** patterns (a pause before the trend resumes)." },
+        { "type": "heading", "text": "Head & shoulders (reversal)", "level": 3 },
+        { "type": "text", "text": "Three peaks — a higher 'head' between two lower 'shoulders'. When price breaks below the **neckline** that connects the lows, an uptrend has likely reversed to a downtrend." },
+        { "type": "diagram", "diagram": "head-shoulders", "caption": "A classic top: the break below the neckline is the trigger." },
+        { "type": "heading", "text": "Double top (reversal)", "level": 3 },
+        { "type": "text", "text": "An 'M' shape: price tests a high, pulls back, and fails to break above on the second attempt. A drop below the **support** level between the peaks confirms the reversal. (Flip it upside-down for a bullish **double bottom**.)" },
+        { "type": "diagram", "diagram": "double-top", "caption": "Two failed attempts at a high, then a break of support." },
+        { "type": "heading", "text": "The pattern family at a glance", "level": 3 },
+        {
+          "type": "table",
+          "caption": "Common patterns and what they suggest",
+          "table": {
+            "headers": ["Pattern", "Type", "Hints at"],
+            "rows": [
+              ["Head & shoulders", "Reversal", "Uptrend ending"],
+              ["Double top / bottom", "Reversal", "Trend flipping"],
+              ["Triangle (asc/desc)", "Continuation", "Pause, then trend resumes"],
+              ["Flag / pennant", "Continuation", "Brief rest in a strong move"],
+              ["Cup & handle", "Continuation", "Bullish breakout building"]
+            ]
+          }
+        },
+        { "type": "callout", "calloutKind": "warning", "text": "Patterns are probabilities, not guarantees — and they're easy to 'see' in hindsight. Wait for the confirming break (and ideally a volume spike) before acting." },
+        { "type": "callout", "calloutKind": "tip", "text": "The breakout level (neckline / support) doubles as a natural place to set your stop-loss." }
+      ]
+    },
+    {
+      "id": "options-basics",
+      "moduleId": "advanced",
+      "title": "Options Basics — Calls & Puts",
+      "summary": "Contracts that give you rights, not obligations. Understand calls, puts, strikes, premiums and moneyness.",
+      "level": "advanced",
+      "durationMin": 8,
+      "icon": "pi pi-ticket",
+      "quizId": "quiz-options",
+      "blocks": [
+        { "type": "text", "text": "An **option** is a contract giving you the *right* — but not the obligation — to buy or sell 100 shares of a stock at a fixed **strike price** before an **expiry** date. You pay a **premium** up front for that right." },
+        { "type": "heading", "text": "The four building-block terms", "level": 3 },
+        {
+          "type": "table",
+          "caption": "The vocabulary of every option",
+          "table": {
+            "headers": ["Term", "Meaning"],
+            "rows": [
+              ["Strike price", "The fixed price you can buy/sell at"],
+              ["Premium", "What you pay to own the option"],
+              ["Expiry", "The date the right runs out"],
+              ["Moneyness", "Whether it's in-the-money (ITM), at-the-money (ATM) or out-of-the-money (OTM)"]
+            ]
+          }
+        },
+        { "type": "heading", "text": "Calls vs. puts", "level": 3 },
+        {
+          "type": "table",
+          "caption": "The two basic options",
+          "table": {
+            "headers": ["", "Call option", "Put option"],
+            "rows": [
+              ["Gives the right to", "Buy", "Sell"],
+              ["You profit when", "Price rises above strike", "Price falls below strike"],
+              ["Max loss (buyer)", "Premium paid", "Premium paid"],
+              ["Bet direction", "Bullish", "Bearish"]
+            ]
+          }
+        },
+        { "type": "callout", "calloutKind": "example", "text": "A $190 call on LUMR (now $182) for a $3 premium profits only if LUMR climbs above $193 ($190 strike + $3 cost) before expiry. Below $190 it expires worthless." },
+        {
+          "type": "keypoints",
+          "items": [
+            "Buying options: max loss is the premium; potential gain can be large (calls) or big (puts).",
+            "Selling (writing) options: you collect the premium but take on much larger risk.",
+            "Options are leveraged — small price moves create big percentage swings."
+          ]
+        },
+        { "type": "callout", "calloutKind": "warning", "text": "Options can expire worthless — you can lose 100% of the premium fast. They're powerful but high-risk; learn thoroughly (and paper-trade) before risking real money." }
+      ]
+    },
+    {
+      "id": "options-greeks",
+      "moduleId": "advanced",
+      "title": "Option Payoffs & The Greeks",
+      "summary": "Read an option's payoff diagram, find its break-even, and meet the Greeks that measure how its price reacts.",
+      "level": "advanced",
+      "durationMin": 9,
+      "icon": "pi pi-sliders-h",
+      "quizId": "quiz-greeks",
+      "blocks": [
+        { "type": "text", "text": "A **payoff diagram** plots your profit or loss against the stock price at expiry. The bend in the line sits at the strike — which is why option payoffs look like a 'hockey stick'." },
+        { "type": "diagram", "diagram": "options-payoff", "caption": "A long call profits as price rises; a long put profits as price falls. Both risk only the premium." },
+        {
+          "type": "formula",
+          "formula": {
+            "expression": "Call break-even = Strike + Premium     ·     Put break-even = Strike − Premium",
+            "where": ["Below/above break-even you're still recovering the premium you paid"]
+          }
+        },
+        { "type": "heading", "text": "The Greeks — how an option's price moves", "level": 3 },
+        { "type": "text", "text": "The **Greeks** measure how an option's premium reacts to different forces. You don't need the maths to use them — just the intuition." },
+        {
+          "type": "table",
+          "caption": "The main Greeks",
+          "table": {
+            "headers": ["Greek", "Measures sensitivity to…", "Plain English"],
+            "rows": [
+              ["Delta", "Stock price", "How much the option moves per $1 move in the stock"],
+              ["Gamma", "Delta itself", "How fast Delta changes"],
+              ["Theta", "Time", "Daily value lost to time decay"],
+              ["Vega", "Volatility", "How much implied volatility helps/hurts"],
+              ["Rho", "Interest rates", "Sensitivity to rate changes (usually minor)"]
+            ]
+          }
+        },
+        { "type": "callout", "calloutKind": "warning", "text": "Theta is the silent killer: every day that passes, an option loses a little value (time decay) — even if the stock doesn't move. Time is working against option buyers." },
+        {
+          "type": "keypoints",
+          "items": [
+            "Payoff bends at the strike; break-even includes the premium you paid.",
+            "Delta ≈ how stock-like the option behaves right now.",
+            "Theta erodes value daily; Vega means volatility itself has a price.",
+            "Buyers have limited risk (premium); sellers can face large or unlimited risk."
+          ]
+        },
+        { "type": "callout", "calloutKind": "tip", "text": "Beginners should buy options (capped risk) before ever selling them (open-ended risk)." }
+      ]
+    },
+    {
+      "id": "futures-derivatives",
+      "moduleId": "advanced",
+      "title": "Futures, Leverage & Derivatives",
+      "summary": "Contracts whose value derives from something else — and the leverage that makes them powerful and dangerous.",
+      "level": "advanced",
+      "durationMin": 8,
+      "icon": "pi pi-forward",
+      "quizId": "quiz-futures",
+      "blocks": [
+        { "type": "text", "text": "A **derivative** is a contract whose value is *derived* from an underlying asset — a stock, index, commodity or currency. Options are one type; **futures** are another." },
+        { "type": "heading", "text": "Futures contracts", "level": 3 },
+        { "type": "text", "text": "A **futures contract** is a binding agreement to buy or sell an asset at a set price on a set future date. Unlike an option, both sides are *obligated* to follow through. They're used to hedge (lock in a price) and to speculate." },
+        { "type": "heading", "text": "Leverage & margin — the double-edged sword", "level": 3 },
+        { "type": "text", "text": "Derivatives let you control a large position with a small deposit called **margin**. This **leverage** multiplies both gains and losses." },
+        {
+          "type": "formula",
+          "formula": {
+            "expression": "Leverage = Position size ÷ Margin posted",
+            "where": ["10× leverage → a 5% move in the asset = a 50% swing in your money", "Losses can exceed your deposit — triggering a margin call"]
+          }
+        },
+        {
+          "type": "table",
+          "caption": "Options vs. futures",
+          "table": {
+            "headers": ["", "Options", "Futures"],
+            "rows": [
+              ["Obligation?", "Right, not obligation (buyer)", "Both sides obligated"],
+              ["Max loss (buyer)", "The premium", "Potentially very large"],
+              ["Upfront cost", "Premium", "Margin deposit"],
+              ["Common use", "Hedging, leveraged bets", "Hedging, speculation"]
+            ]
+          }
+        },
+        { "type": "callout", "calloutKind": "warning", "text": "Leverage is the fastest way to blow up an account. A modest adverse move can wipe out your entire margin — and then some. Treat it with extreme caution." },
+        { "type": "callout", "calloutKind": "note", "text": "Derivatives aren't inherently 'bad' — farmers and airlines use them to lock in prices and reduce risk. The danger is using leverage to gamble." }
+      ]
+    },
+    {
+      "id": "diversification",
+      "moduleId": "advanced",
+      "title": "Portfolio Theory & Diversification",
+      "summary": "Why spreading your bets is the closest thing to a free lunch in finance — and how the efficient frontier formalises it.",
+      "level": "advanced",
+      "durationMin": 9,
+      "icon": "pi pi-th-large",
+      "quizId": "quiz-portfolio",
+      "blocks": [
+        { "type": "text", "text": "**Diversification** means not putting all your eggs in one basket. When holdings don't move in lockstep, a loss in one can be offset by a gain in another — cutting risk *without* necessarily cutting your expected return." },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "donut",
+            "title": "A sample diversified allocation",
+            "labels": ["Tech", "Healthcare", "Financials", "Energy", "Bonds", "Cash"],
+            "series": [{ "name": "Allocation", "data": [30, 20, 15, 10, 20, 5] }]
+          }
+        },
+        { "type": "heading", "text": "Correlation is the secret ingredient", "level": 3 },
+        { "type": "text", "text": "**Correlation** measures whether two assets move together. Combining assets with low or negative correlation smooths your overall ride — that's why bonds are often paired with stocks." },
+        {
+          "type": "keypoints",
+          "items": [
+            "Correlation +1 = move together; 0 = unrelated; −1 = move opposite.",
+            "Low-correlation mixes reduce portfolio swings without sacrificing return.",
+            "Diversify across sectors, geographies and asset classes (stocks, bonds, cash)."
+          ]
+        },
+        { "type": "heading", "text": "The efficient frontier", "level": 3 },
+        { "type": "text", "text": "Plot every possible portfolio on a risk-vs-return chart and the best ones form a curve called the **efficient frontier** — the highest return achievable for each level of risk. Single stocks almost always sit *below* it: more risk for the same return." },
+        { "type": "diagram", "diagram": "efficient-frontier", "caption": "Diversified mixes on the frontier beat single stocks on a risk-adjusted basis." },
+        { "type": "heading", "text": "Asset allocation & rebalancing", "level": 3 },
+        { "type": "text", "text": "**Asset allocation** — your split between stocks, bonds and cash — drives most of your long-run risk and return. Over time winners drift to a bigger weight, so you **rebalance** back to target, which quietly forces 'sell high, buy low'." },
+        { "type": "callout", "calloutKind": "tip", "text": "Diversification protects against the unknown. You can't predict which holding will stumble — so don't depend on any single one." },
+        { "type": "callout", "calloutKind": "warning", "text": "In a crisis, correlations can jump toward 1 — many assets fall together. Diversification reduces risk; it never eliminates it." }
+      ]
+    },
+    {
+      "id": "macro-forces",
+      "moduleId": "advanced",
+      "title": "Macro Forces & Interest Rates",
+      "summary": "Zoom out: how interest rates, inflation, growth and central banks push and pull the whole market.",
+      "level": "advanced",
+      "durationMin": 8,
+      "icon": "pi pi-globe",
+      "quizId": "quiz-macro",
+      "blocks": [
+        { "type": "text", "text": "No stock trades in a vacuum. **Macroeconomic** forces — interest rates, inflation, growth and central-bank policy — set the tide that lifts or sinks most boats at once." },
+        { "type": "heading", "text": "Interest rates: the master dial", "level": 3 },
+        { "type": "text", "text": "When central banks (like the Fed) raise **interest rates**, borrowing gets pricier, safer bonds pay more, and the present value of a company's future profits falls. That tends to pressure stocks — especially fast-growing 'growth' names whose value is far in the future." },
+        {
+          "type": "table",
+          "caption": "How big macro forces typically push stocks",
+          "table": {
+            "headers": ["Force", "When it rises…", "Usual effect on stocks"],
+            "rows": [
+              ["Interest rates", "Borrowing costlier, bonds pay more", "Headwind (esp. growth stocks)"],
+              ["Inflation", "Prices climbing", "Mixed — erodes margins & real returns"],
+              ["GDP growth", "Economy expanding", "Tailwind for earnings"],
+              ["Unemployment", "More people jobless", "Headwind — weaker demand"]
+            ]
+          }
+        },
+        { "type": "heading", "text": "Risk-on vs risk-off", "level": 3 },
+        { "type": "text", "text": "When confidence is high, money flows into stocks ('risk-on'). When fear rises, it rotates to safe havens like cash and government bonds ('risk-off'). Whole sectors move together on these shifts." },
+        {
+          "type": "keypoints",
+          "items": [
+            "Rates up → bonds more attractive, growth stocks pressured.",
+            "Central-bank decisions and inflation data move the whole market at once.",
+            "Different sectors react differently — banks may like higher rates; tech often doesn't.",
+            "You can't control macro — but understanding it explains big market swings."
+          ]
+        },
+        { "type": "callout", "calloutKind": "note", "text": "'Don't fight the Fed' is an old saying: monetary policy is a tide strong enough to overwhelm most individual stock stories." },
+        { "type": "callout", "calloutKind": "tip", "text": "For long-term investors, the goal isn't to predict macro — it's to stay diversified enough to survive whatever it does." }
+      ]
+    },
+    {
+      "id": "trading-psychology",
+      "moduleId": "advanced",
+      "title": "Trading Psychology & Behavioral Finance",
+      "summary": "Markets mirror human emotion. Learn the biases that sabotage investors — and the habits that beat them.",
+      "level": "advanced",
+      "durationMin": 7,
+      "icon": "pi pi-heart",
+      "quizId": "quiz-psychology",
+      "blocks": [
+        { "type": "text", "text": "Most investing mistakes aren't about analysis — they're about **emotion**. Fear makes us sell bottoms; greed makes us buy tops. **Behavioral finance** is the study of these predictable mental shortcuts (biases) that lead us astray." },
+        { "type": "text", "text": "The market cycle is really an emotional cycle — the same loop of optimism and fear we saw in the Foundations module:" },
+        { "type": "diagram", "diagram": "bull-bear-cycle", "caption": "Risk peaks at euphoria; opportunity peaks at capitulation — the opposite of how it feels." },
+        { "type": "heading", "text": "The biases to watch for", "level": 3 },
+        {
+          "type": "table",
+          "caption": "Common cognitive biases and how they hurt",
+          "table": {
+            "headers": ["Bias", "What it does"],
+            "rows": [
+              ["FOMO", "Chasing stocks after they've already run up"],
+              ["Loss aversion", "Holding losers too long, hoping to break even"],
+              ["Overconfidence", "Oversized bets after a few wins"],
+              ["Anchoring", "Fixating on the price you paid, not current value"],
+              ["Herding", "Doing what the crowd does, especially at extremes"],
+              ["Confirmation bias", "Only seeking info that agrees with you"]
+            ]
+          }
+        },
+        { "type": "callout", "calloutKind": "warning", "text": "Loss aversion is the costliest: studies suggest a loss hurts about twice as much as an equal gain feels good — pushing us to cut winners early and ride losers down." },
+        { "type": "heading", "text": "Beating your own brain", "level": 3 },
+        {
+          "type": "keypoints",
+          "items": [
+            "Write a plan when calm; follow it when the market is loud.",
+            "Use rules (stop-loss, position size, checklist) to remove in-the-moment emotion.",
+            "Keep a trading journal — review decisions, not just outcomes.",
+            "Automate and diversify so no single emotional moment can sink you."
+          ]
+        },
+        { "type": "callout", "calloutKind": "tip", "text": "A written plan and a journal beat willpower every time. The edge isn't predicting the market — it's managing yourself." },
+        { "type": "callout", "calloutKind": "note", "text": "'Be fearful when others are greedy, and greedy when others are fearful.' — a timeless reminder that the crowd is often wrong at the extremes." }
+      ]
+    }
+  ]
+}
